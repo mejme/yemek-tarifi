@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.mejme.yemektarifi.UygulamaTestleri" tests="2" failures="1" errors="0" skipped="0" time="16.087" timestamp="2026-12-14T19:56:37" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="yapilisSekmesiAcilir" classname="com.mejme.yemektarifi.UygulamaTestleri" time="13.213">
+    <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+at com.mejme.yemektarifi.UygulamaTestleri.yapilisSekmesiAcilir(UygulamaTestleri.kt:59)
+</failure>
+  </testcase>
+  <testcase name="tumAdimlarHatasizIslenir" classname="com.mejme.yemektarifi.UygulamaTestleri" time="1.345" />
+</testsuite>
