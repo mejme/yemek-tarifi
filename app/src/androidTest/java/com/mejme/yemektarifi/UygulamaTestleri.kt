@@ -54,18 +54,23 @@ class UygulamaTestleri {
         // Tarif listesi yüklenene kadar bekle ve "Cacık" kartını aç
         kural.waitUntil(15_000) { kural.onAllNodesWithText("Cacık", substring = true).fetchSemanticsNodes().isNotEmpty() }
         kural.onAllNodesWithText("Cacık", substring = true).onFirst().performClick()
-
-        // Detay ekranında "Yapılışı" sekmesini bul (gerekirse kaydır) ve dokun
-        kural.waitUntil(10_000) { kural.onAllNodesWithText("Yapılışı", substring = true).fetchSemanticsNodes().isNotEmpty() }
-        kural.onAllNodesWithText("Yapılışı", substring = true).onFirst().performClick()
-
-        // Adımlar görünmeli (uygulama kapanırsa test burada başarısız olur)
-        kural.waitUntil(10_000) { kural.onAllNodesWithText("Adım 1").fetchSemanticsNodes().isNotEmpty() }
-
-        // Listenin sonuna kadar kaydırarak tüm adımların çizilmesini sağla
-        runCatching {
-            kural.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Kaynak", substring = true))
+        // Ana sayfa ekrandan tamamen kalkana kadar bekle (geçiş animasyonu)
+        kural.waitUntil(10_000) {
+            kural.onAllNodesWithText("Bugün ne pişiriyoruz", substring = true).fetchSemanticsNodes().isEmpty()
         }
+
+        // Detay ekranında "Yapılışı" sekmesine kadar kaydır (küçük ekranlarda aşağıda kalır) ve dokun
+        kural.waitUntil(10_000) { kural.onAllNodes(hasScrollAction()).fetchSemanticsNodes().isNotEmpty() }
+        kural.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Yapılışı", substring = true))
+        kural.onAllNodesWithText("Yapılışı", substring = true).onFirst().performClick()
+        kural.waitForIdle()
+
+        // Adımlara kaydır: uygulama kapanırsa veya adımlar çizilemezse test burada başarısız olur
+        kural.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Adım 1"))
+        kural.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Adım 8"))
+
+        // Listenin sonuna (Kaynak kartı) kadar kaydırarak tüm adımların çizilmesini sağla
+        kural.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Kaynak", substring = true))
         kural.waitForIdle()
     }
 }
