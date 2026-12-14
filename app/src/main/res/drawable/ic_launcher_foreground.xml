@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simgenin ön yüzü: buharı tüten bir tencere çizimi (108x108 birimlik tuval) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Tencere gövdesi -->
+    <path
+        android:fillColor="#FFF8F2"
+        android:pathData="M32,52 L76,52 L73,74 Q72,80 66,80 L42,80 Q36,80 35,74 Z" />
+    <!-- Tencere kapağı -->
+    <path
+        android:fillColor="#FFF8F2"
+        android:pathData="M29,46 L79,46 Q80,46 80,48 L80,49 Q80,50 79,50 L29,50 Q28,50 28,49 L28,48 Q28,46 29,46 Z" />
+    <!-- Kapak tutacağı -->
+    <path
+        android:fillColor="#FFF8F2"
+        android:pathData="M50,41 L58,41 Q59,41 59,42 L59,45 L49,45 L49,42 Q49,41 50,41 Z" />
+    <!-- Yan kulplar -->
+    <path
+        android:fillColor="#FFF8F2"
+        android:pathData="M24,56 L32,56 L32,60 L24,60 Q22,60 22,58 Q22,56 24,56 Z M76,56 L84,56 Q86,56 86,58 Q86,60 84,60 L76,60 Z" />
+    <!-- Buhar çizgileri -->
+    <path
+        android:strokeColor="#FFF8F2"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M44,36 Q41,32 44,28 Q47,24 44,20 M54,36 Q51,32 54,28 Q57,24 54,20 M64,36 Q61,32 64,28 Q67,24 64,20" />
+</vector>

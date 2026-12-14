@@ -1,0 +1,269 @@
+{
+  "techniques": [
+    {
+      "id": "kup_dograma",
+      "name": "Küp küp doğrama",
+      "emoji": "🔪",
+      "summary": "Sebzeyi zar gibi küçük küplere bölmek.",
+      "description": "Tariflerde en sık geçen doğrama şeklidir. Parçalar aynı boyda olursa hepsi aynı anda pişer. 'Küçük küp' yaklaşık nohut tanesi, 'iri küp' ise yaklaşık şeker küpü büyüklüğündedir.",
+      "steps": [
+        "Sebzeyi yıka, gerekiyorsa kabuğunu soy. Kesme tahtasının altına ıslak bir bez koy ki kaymasın.",
+        "Sebzeyi düz bir yüzey oluşturacak şekilde ortadan ikiye kes ve düz tarafını tahtaya yatır (artık yuvarlanmaz).",
+        "Önce boyuna, eşit aralıklarla dilimler kes.",
+        "Dilimleri 90 derece çevir ve aynı genişlikte enine kes; ortaya küpler çıkar.",
+        "Soğanda kök kısmını kesme; dilimleri bir arada tutar, iş bitince atarsın."
+      ],
+      "tip": "Bıçağı tutmayan elinin parmak uçlarını içe doğru kıvır (pençe gibi). Bıçak eklemlerine yaslanarak ilerler, parmağını kesmezsin.",
+      "wiki": ["en:Brunoise", "en:Mirepoix (cuisine)", "en:Knife skills"]
+    },
+    {
+      "id": "ince_kiyma_dograma",
+      "name": "İnce ince kıyma",
+      "emoji": "🌿",
+      "summary": "Yeşillikleri (maydanoz, dereotu, nane) çok ince doğramak.",
+      "description": "Yeşillikler yemeğe hem renk hem koku katar. Ne kadar ince kıyılırsa yemeğe o kadar iyi dağılır.",
+      "steps": [
+        "Yeşilliği bol suda yıka, silkeleyip kağıt havluyla iyice kurula (ıslak yeşillik ezilir).",
+        "Kalın saplarını kes. Yaprakları avucunda topla, sıkıca bir araya getir.",
+        "Bıçakla ince ince dilimle.",
+        "Doğradığın yığını toparla, bir elinle bıçağın sırtını bastırıp bıçağı sallayarak birkaç kez daha üzerinden geç."
+      ],
+      "tip": "Yeşillikleri yemeğe pişmenin sonunda ekle; uzun pişerse rengi kararır, kokusu kaçar.",
+      "wiki": ["en:Parsley", "tr:Maydanoz"]
+    },
+    {
+      "id": "yarim_ay_dograma",
+      "name": "Yarım ay / halka doğrama",
+      "emoji": "🌓",
+      "summary": "Soğan veya biberi ince şeritler halinde kesmek.",
+      "description": "Salata, sote ve zeytinyağlılarda kullanılır. Soğan ince yarım aylar, biber ince halkalar ya da şeritler olur.",
+      "steps": [
+        "Soğanın iki ucunu kes, kabuğunu soy.",
+        "Kökten uca doğru ortadan ikiye böl, düz yüzü tahtaya yatır.",
+        "Bıçakla ince ince dilimle; her dilim yarım ay şeklinde olur.",
+        "Biber için: sapını kes, içindeki çekirdekleri temizle ve enine ince halkalar halinde doğra."
+      ],
+      "tip": "Dilimler ne kadar inceyse o kadar çabuk yumuşar.",
+      "wiki": ["en:Onion", "tr:Soğan"]
+    },
+    {
+      "id": "rendeleme",
+      "name": "Rendeleme",
+      "emoji": "🧀",
+      "summary": "Sebzeyi rende ile ufalamak.",
+      "description": "Rendenin iri delikli yüzü (kalın) salatalık ve havuç için, ince yüzü soğan ve sarımsak için kullanılır. Domates rendelerken kabuğu elinde kalır; böylece kabuğu kolayca ayırmış olursun.",
+      "steps": [
+        "Rendeyi bir kasenin ya da tahtanın üzerine sağlam bas.",
+        "Sebzeyi sıkıca tut ve yukarıdan aşağıya bastırarak sürt.",
+        "Sebze küçülünce dur! Son parçayı rendelemeye çalışma, parmağını keser. Kalan küçük parçayı bıçakla doğra."
+      ],
+      "tip": "Rendelenmiş soğanın suyunu elinle sıkarak çıkarırsan köftelerin dağılmaz.",
+      "wiki": ["en:Grater"]
+    },
+    {
+      "id": "domates_soyma",
+      "name": "Domates kabuğu soyma",
+      "emoji": "🍅",
+      "summary": "Domatesin ince kabuğunu kolayca çıkarmak.",
+      "description": "Pişen yemekte domates kabuğu kıvrılıp sert parçalar halinde kalır. Kabuğu soymanın iki kolay yolu var.",
+      "steps": [
+        "Kolay yol: Bıçağı keskin değilse soyacak kullan; domatesi çevirerek kabuğunu ince ince soy.",
+        "Rende yolu: Domatesi ikiye kes, kesik yüzünü rendeye sürt; kabuk elinde kalır.",
+        "Haşlama yolu: Domatesin altına bıçakla küçük bir çarpı çiz, 30 saniye kaynar suya at, sonra soğuk suya al. Kabuk çarpıdan kolayca soyulur."
+      ],
+      "wiki": ["en:Tomato", "tr:Domates"]
+    },
+    {
+      "id": "sarimsak_ezme",
+      "name": "Sarımsak ezme",
+      "emoji": "🧄",
+      "summary": "Sarımsağı ezip püre haline getirmek.",
+      "description": "Sarımsak başı (kafa) birçok dişten oluşur; tariflerde '1 diş' denince bunlardan biri kastedilir.",
+      "steps": [
+        "Sarımsak başından bir diş ayır.",
+        "Dişi tahtaya koy, bıçağın düz yüzünü üstüne yatır ve avucunla bastır; kabuğu çatlar.",
+        "Kabuğu soy, uçtaki sert kısmı kes.",
+        "Sarımsak presin varsa içine koyup sık. Yoksa çok ince doğra, üzerine bir tutam tuz serp ve bıçağın düz yüzüyle tahtaya sürterek ez."
+      ],
+      "tip": "Sarımsak çok çabuk yanar ve acılaşır; yağa en son ekle ve 30 saniyeden fazla kavurma.",
+      "wiki": ["en:Garlic", "tr:Sarımsak"]
+    },
+    {
+      "id": "kavurma",
+      "name": "Kavurma (soteleme)",
+      "emoji": "🍳",
+      "summary": "Malzemeyi az yağda, karıştırarak pişirmek.",
+      "description": "Soğan, sebze veya et az yağda karıştırılarak pişirilir. Soğan kavrulunca önce yumuşar, sonra şeffaflaşır, en son hafif pembeleşir. Kavurma yemeğin lezzetinin temelidir.",
+      "steps": [
+        "Tencereyi/tavayı orta ateşte 1 dakika ısıt, yağı ekle.",
+        "Yağ ısınınca (tavayı eğince akışkan şekilde yayılır) malzemeyi ekle.",
+        "Tahta kaşıkla ara ara karıştır; dibe yapışmasın.",
+        "Soğan için: kenarları şeffaf ve yumuşak olunca hazırdır (genelde 4-5 dakika)."
+      ],
+      "tip": "Kararıyor ve acı kokuyorsa ateş fazla yüksektir; ocağı kıs.",
+      "wiki": ["en:Sautéing"]
+    },
+    {
+      "id": "un_kavurma",
+      "name": "Un kavurma",
+      "emoji": "🥄",
+      "summary": "Unu yağda kısa süre karıştırarak pişirmek.",
+      "description": "Çorbaları koyulaştırmak için un önce yağda kavrulur. Böylece çiğ un kokusu gider ve çorba topaklanmaz.",
+      "steps": [
+        "Unu yağın içine serp.",
+        "Tahta kaşıkla durmadan karıştır; un yağı emip hamurumsu olur.",
+        "1-2 dakika sonra hafif kurabiye gibi kokmaya başlayınca hazırdır.",
+        "Sıvıyı (su, süt) ekledikten sonra topak kalmaması için hemen karıştır."
+      ],
+      "wiki": ["en:Roux"]
+    },
+    {
+      "id": "kaynatma",
+      "name": "Kaynatma",
+      "emoji": "♨️",
+      "summary": "Sıvıyı fokurdayana kadar ısıtmak.",
+      "description": "Su kaynayınca yüzeyde sürekli büyük kabarcıklar çıkar (fokur fokur). 'Kaynayınca altını kıs' denince: kabarcıklar çıktığı an ocağı kısıp hafif tıkırdayarak pişmesini sağlarsın.",
+      "steps": [
+        "Tencereye sıvıyı koy, ocağı yüksek ateşe aç.",
+        "Kapağı kapatırsan daha çabuk kaynar.",
+        "Büyük kabarcıklar sürekli çıkmaya başlayınca kaynamış demektir.",
+        "Tarifte 'kısık ateşte pişir' yazıyorsa ocağı kıs; yüzeyde küçük küçük kabarcıklar kalmalı."
+      ],
+      "tip": "Süt ve çorba kaynayınca bir anda taşabilir; o sırada ocağın başından ayrılma.",
+      "wiki": ["en:Boiling", "en:Simmering"]
+    },
+    {
+      "id": "kopuk_alma",
+      "name": "Köpüğünü alma",
+      "emoji": "🫧",
+      "summary": "Kaynayan yemeğin yüzündeki köpüğü kaşıkla almak.",
+      "description": "Mercimek, et, nohut ve fasulye kaynarken yüzeyde gri-beyaz köpük oluşur. Alınırsa yemek daha berrak ve temiz lezzetli olur.",
+      "steps": [
+        "Kaynamaya başlayınca yüzeyde toplanan köpüğe bak.",
+        "Bir kaşığı yüzeye yatık tutup köpüğü sıyır.",
+        "Köpüğü yanında duran bir kaseye at. Köpük bitene kadar 2-3 kez tekrarla."
+      ],
+      "wiki": ["en:Skimming (cooking)"]
+    },
+    {
+      "id": "pirinc_yikama",
+      "name": "Pirinç / bakliyat yıkama",
+      "emoji": "🍚",
+      "summary": "Nişastasını ve tozunu suyla gidermek.",
+      "description": "Pirinç ve mercimeğin üzerindeki nişasta ve toz yıkanmazsa yemek lapa olur. Pilavda ayrıca ılık tuzlu suda bekletmek taneleri tane tane yapar.",
+      "steps": [
+        "Pirinci/mercimeği bir kaseye koy, üzerini geçecek kadar su ekle.",
+        "Elinle karıştır; su bulanıklaşır.",
+        "Suyu dök (taneleri dökmemek için kasenin ağzını elinle kapat ya da süzgeç kullan).",
+        "Su berraklaşana kadar 3-5 kez tekrarla.",
+        "Pilav için: ılık suya 1 tatlı kaşığı tuz ekle ve pirinci 20-30 dakika beklet, sonra süz."
+      ],
+      "wiki": ["en:Rice", "tr:Pirinç"]
+    },
+    {
+      "id": "baklagil_islatma",
+      "name": "Kuru bakliyatı ıslatma",
+      "emoji": "🫘",
+      "summary": "Kuru fasulye ve nohudu bir gece suda bekletmek.",
+      "description": "Kurumuş taneler suyu emip şişer; böylece daha çabuk ve eşit pişer, daha az gaz yapar.",
+      "steps": [
+        "Fasulyeyi/nohudu ayıkla (taş veya bozuk tane varsa at) ve yıka.",
+        "Geniş bir kaba koy; üzerini 3-4 parmak geçecek kadar ılık su ekle (iki katı kadar şişecek).",
+        "Üzerini kapat, 8-12 saat (bir gece) beklet.",
+        "Pişirmeden önce bu suyu dök, taneleri yıka."
+      ],
+      "tip": "Unuttuysan: kaynar su dök ve 2-3 saat beklet. Tamamen aynı olmaz ama iş görür.",
+      "wiki": ["en:Chickpea", "en:Common bean"]
+    },
+    {
+      "id": "demlendirme",
+      "name": "Demlendirme",
+      "emoji": "⏳",
+      "summary": "Pişen pilavı ocak kapalıyken kapağı kapalı dinlendirmek.",
+      "description": "Pilav suyunu çektikten sonra içerideki buharla pişmeyi tamamlar. Taneler yumuşar ve birbirinden ayrılır.",
+      "steps": [
+        "Pilav suyunu çekince ocağı kapat.",
+        "Kapağı aç, tencerenin ağzına temiz bir kağıt havlu ya da bez ört.",
+        "Kapağı tekrar kapat (havlu buharı emer, damlayan su pilavı lapa yapmaz).",
+        "15-20 dakika hiç açmadan beklet. Sonra alttan üste hafifçe karıştır."
+      ],
+      "wiki": ["en:Pilaf"]
+    },
+    {
+      "id": "yogurt_ilistirma",
+      "name": "Terbiye / ılıştırma",
+      "emoji": "🥣",
+      "summary": "Yoğurtlu/yumurtalı karışımı kesilmeden sıcak yemeğe eklemek.",
+      "description": "Soğuk yoğurt doğrudan kaynar çorbaya dökülürse kesilir (pütür pütür olur). Bunu önlemek için önce sıcak sıvıdan biraz alıp karışıma ekleyerek ısısını yavaşça yükseltirsin.",
+      "steps": [
+        "Yoğurt, yumurta ve unu bir kasede pürüzsüz olana kadar çırp.",
+        "Tencereden bir kepçe sıcak sıvı al, çırparak YAVAŞÇA kaseye ekle.",
+        "Bunu 3-4 kepçe tekrarla; karışım ılınır.",
+        "Şimdi kasedekini tencereye ince ince dökerken tencereyi sürekli karıştır.",
+        "Kaynayana kadar aynı yönde karıştırmaya devam et."
+      ],
+      "wiki": ["en:Tempering (cooking)"]
+    },
+    {
+      "id": "yogurma",
+      "name": "Yoğurma",
+      "emoji": "🤲",
+      "summary": "Hamuru ya da köfte harcını elle iyice karıştırmak.",
+      "description": "Hamur yoğruldukça esnekleşir; köfte harcı yoğruldukça malzemeler birbirine tutunur ve pişerken dağılmaz.",
+      "steps": [
+        "Malzemeleri geniş bir kaba koy.",
+        "Avuç içinle bastır, sonra kenarı katlayıp tekrar bastır.",
+        "Kabı çeyrek tur çevir ve tekrarla.",
+        "Hamur için: ele yapışmayan, pürüzsüz ve yumuşak (kulak memesi kıvamı) olana kadar 8-10 dakika yoğur."
+      ],
+      "tip": "Elin yapışıyorsa ellerini ıslat (köfte) ya da hafif unla (hamur).",
+      "wiki": ["en:Kneading"]
+    },
+    {
+      "id": "hamur_acma",
+      "name": "Oklava ile hamur açma",
+      "emoji": "🪵",
+      "summary": "Hamuru ince ve eşit bir yaprak haline getirmek.",
+      "description": "Oklava ince uzun bir merdanedir. Hamur ortadan dışarıya doğru açılır, sık sık çevrilerek eşit kalınlıkta tutulur.",
+      "steps": [
+        "Tezgaha ve oklavaya biraz un serp.",
+        "Hamuru avucunla bastırıp yuvarlak yassı bir şekil ver.",
+        "Oklavayı ortadan dışarıya doğru it; her seferinde hamuru çeyrek tur çevir.",
+        "Hamur yapışırsa altına ve üstüne az un serp.",
+        "İstenen inceliğe (mantı için altındaki tezgahın rengi hafif görünecek kadar) gelene kadar devam et."
+      ],
+      "wiki": ["en:Rolling pin"]
+    },
+    {
+      "id": "kizartma",
+      "name": "Yağda kızartma",
+      "emoji": "🔥",
+      "summary": "Malzemeyi kızgın yağda pişirip kızartmak.",
+      "description": "Yağ yeterince ısınmazsa malzeme yağı emer ve yağlı olur; çok ısınırsa dışı yanar içi çiğ kalır.",
+      "steps": [
+        "Tavaya 1-2 parmak yağ koy, orta-yüksek ateşte ısıt.",
+        "Isı testi: tahta kaşığın sapını yağa batır; etrafında küçük kabarcıklar çıkıyorsa hazır.",
+        "Malzemenin üzerindeki suyu kağıt havluyla iyice kurula (su yağa değince sıçratır!).",
+        "Malzemeyi kendinden uzağa doğru yavaşça bırak. Tavayı aşırı doldurma.",
+        "Altı kızarınca maşa ile çevir; kızaranları kağıt havlu serili tabağa al."
+      ],
+      "tip": "GÜVENLİK: Yağ alev alırsa ASLA su dökme! Ocağı kapat ve üzerine kapak ya da ıslak bez ört.",
+      "wiki": ["en:Frying", "en:Deep frying"]
+    },
+    {
+      "id": "firin_on_isitma",
+      "name": "Fırını önceden ısıtma",
+      "emoji": "🌡️",
+      "summary": "Yemeği koymadan önce fırını istenen dereceye getirmek.",
+      "description": "Soğuk fırına konan yemek eşit pişmez. Tarifte '200°C fırın' yazıyorsa yemeği koyduğunda fırın zaten 200°C olmalıdır.",
+      "steps": [
+        "Fırının içindeki tepsileri çıkar (kullanacağın hariç).",
+        "Ayar düğmesini 'alt-üst ısıtma' (iki yatay çizgi) konumuna, ısıyı tarifteki dereceye getir.",
+        "10-15 dakika bekle; çoğu fırında ısıya ulaşınca ışık söner ya da sinyal verir.",
+        "Tepsiyi orta rafa koy."
+      ],
+      "tip": "Sıcak tepsiyi her zaman fırın eldiveniyle tut.",
+      "wiki": ["en:Oven"]
+    }
+  ]
+}

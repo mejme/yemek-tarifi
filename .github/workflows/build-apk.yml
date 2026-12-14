@@ -1,0 +1,68 @@
+# Her main'e yüklemede APK'yı derler ve "Releases" sayfasına koyar.
+# APK adı VERSION dosyasındaki sayıya göre verilir: yemek_tarifi_v1.apk, yemek_tarifi_v2.apk ...
+name: APK Derle
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # Release oluşturmak ve hata günlüğünü yazmak için
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v4
+
+      - name: Java 17 kur
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Gradle kur
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+
+      - name: Tarif verilerini doğrula
+        run: python3 tools/validate_recipes.py
+
+      - name: APK derle
+        run: |
+          set -o pipefail
+          gradle assembleRelease --stacktrace --no-daemon 2>&1 | tee build.log
+
+      - name: APK'yı adlandır
+        id: surum
+        run: |
+          V=$(tr -d '[:space:]' < VERSION)
+          echo "v=$V" >> "$GITHUB_OUTPUT"
+          cp app/build/outputs/apk/release/app-release.apk "yemek_tarifi_v${V}.apk"
+
+      - name: Release'e yükle
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.surum.outputs.v }}
+          name: Yemek Tarifi v${{ steps.surum.outputs.v }}
+          body: "Telefonuna indirip kurmak için aşağıdaki yemek_tarifi_v${{ steps.surum.outputs.v }}.apk dosyasına dokun."
+          files: yemek_tarifi_v${{ steps.surum.outputs.v }}.apk
+          make_latest: true
+
+      # Derleme hata verirse günlüğü "build-logs" dalına yazar (hata ayıklamak için)
+      - name: Hata günlüğünü kaydet
+        if: failure()
+        run: |
+          [ -f build.log ] || echo "build.log yok (doğrulama adımında hata olabilir)" > build.log
+          grep -nE "^e: |error:|FAILURE|What went wrong" build.log | head -200 > ozet.txt || true
+          tail -c 150000 build.log > son.txt
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git checkout --orphan build-logs
+          git rm -rf --cached . > /dev/null
+          git add -f ozet.txt son.txt
+          git commit -m "Derleme hata günlüğü ${GITHUB_SHA}"
+          git push -f origin build-logs

@@ -1,0 +1,9 @@
+# Derleme çıktıları ve yerel ayarlar repoya yüklenmez
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/

@@ -1,0 +1,7 @@
+{
+  "cuisines": [
+    { "id": "tr", "name": "Türkiye", "flag": "🇹🇷" },
+    { "id": "it", "name": "İtalya", "flag": "🇮🇹" },
+    { "id": "asya", "name": "Asya", "flag": "🥢" }
+  ]
+}
