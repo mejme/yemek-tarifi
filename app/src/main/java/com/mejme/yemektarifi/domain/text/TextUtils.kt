@@ -17,8 +17,10 @@ sealed interface StepSegment {
 }
 
 object StepMarkup {
-    // [[kup_dograma|küçük küpler halinde doğra]] (teknik) veya {{sivi_yag}} (malzeme miktarı) biçimlerini yakalar
-    private val regex = Regex("""\[\[([a-z0-9_]+)\|([^\]]+)]]|\{\{([a-z0-9_]+)}}""")
+    // [[kup_dograma|küçük küpler halinde doğra]] (teknik) veya {{sivi_yag}} (malzeme miktarı) biçimlerini yakalar.
+    // DİKKAT: Android'in düzenli ifade motoru (ICU) kaçışsız "}" ve "]" karakterlerinde çöker;
+    // bu yüzden tüm köşeli ve süslü parantezler "\\" ile kaçışlı yazıldı.
+    private val regex = Regex("""\[\[([a-z0-9_]+)\|([^\]]+)\]\]|\{\{([a-z0-9_]+)\}\}""")
 
     /** Metni düz yazı, teknik bağlantısı ve malzeme miktarı parçalarına ayırır */
     fun parse(text: String): List<StepSegment> {
