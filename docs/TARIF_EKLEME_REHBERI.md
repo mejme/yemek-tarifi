@@ -37,7 +37,10 @@ Tarifler `app/src/main/assets/recipes/` klasöründe durur:
 }
 ```
 
-- **Teknik bağlantısı:** `[[teknik_id|görünen yazı]]` → uygulamada renkli ve tıklanabilir olur.
+- **Teknik bağlantısı:** `[[teknik_id|görünen yazı]]` → uygulamada yeşil ve tıklanabilir olur.
+- **Adım içinde miktar:** `{{malzeme_id}}` → o adımda kullanılacak miktar kalın yazılır (örn. `Tencereye {{sivi_yag}} koy` → "Tencereye **2 yemek kaşığı (dolu) sıvı yağ** koy"). Kişi sayısı değişince miktar da değişir. Türkçe ek gerekiyorsa: `Soğanı ({{sogan}}) doğra`.
+- **Aynı malzeme iki kez** geçiyorsa ikincisine `"key": "tereyagi_servis"` gibi ayrı bir ad ver ve adımda `{{tereyagi_servis}}` yaz.
+- **Kaşık ölçüleri:** toz/salça için `silme ...` veya `tepeleme ...`, sıvılar için `yemek kaşığı (dolu)` yaz. Tereyağına not olarak "ceviz büyüklüğünde" gibi bir karşılık ekle.
 - **Zorluk:** `COK_KOLAY`, `KOLAY`, `ORTA`, `ZOR`
 - **Malzeme `id`'si** mutlaka `ingredients.json` içinde olmalı. Yeni malzeme gerekiyorsa önce oraya ekle.
 - **`timerMinutes`** yazılırsa adımın yanında ⏱️ zamanlayıcı butonu çıkar.

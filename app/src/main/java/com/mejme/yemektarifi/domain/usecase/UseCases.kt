@@ -74,10 +74,11 @@ class BuildShareTextUseCase {
             }
             appendLine()
             appendLine("*👩‍🍳 Yapılışı*")
+            val amountOf = AmountFormatter.resolver(recipe.ingredients, defs, scale)
             var n = 1
             recipe.sections.forEach { s ->
                 appendLine("_${s.title}_")
-                s.steps.forEach { appendLine("${n++}. ${StepMarkup.plain(it.text)}") }
+                s.steps.forEach { appendLine("${n++}. ${StepMarkup.plain(it.text, amountOf)}") }
                 appendLine()
             }
             append("Afiyet olsun! 😋")
@@ -88,9 +89,10 @@ class BuildShareTextUseCase {
 class BuildAssistantPromptUseCase {
 
     /** Kullanıcının şu an bulunduğu adım = tiklenmemiş ilk adım */
-    fun currentStep(recipe: Recipe, checked: Set<String>): Pair<Int, String>? {
+    fun currentStep(recipe: Recipe, checked: Set<String>, defs: Map<String, IngredientDef>): Pair<Int, String>? {
+        val amountOf = AmountFormatter.resolver(recipe.ingredients, defs, 1.0)
         recipe.allSteps.forEachIndexed { i, st ->
-            if (st.id !in checked) return (i + 1) to StepMarkup.plain(st.text)
+            if (st.id !in checked) return (i + 1) to StepMarkup.plain(st.text, amountOf)
         }
         return null
     }
@@ -120,17 +122,18 @@ class BuildAssistantPromptUseCase {
         appendLine("Malzemeler:")
         recipe.ingredients.forEach { appendLine("- " + AmountFormatter.ingredientLine(it, defs, 1.0)) }
         appendLine("Adımlar ([x] = kullanıcı bitirdi, [ ] = henüz yapmadı):")
+        val amountOf = AmountFormatter.resolver(recipe.ingredients, defs, 1.0)
         var n = 1
         recipe.sections.forEach { s ->
             appendLine("## ${s.title}")
             s.steps.forEach { st ->
                 val mark = if (st.id in checked) "[x]" else "[ ]"
-                appendLine("$mark $n. ${StepMarkup.plain(st.text)}")
+                appendLine("$mark $n. ${StepMarkup.plain(st.text, amountOf)}")
                 n++
             }
         }
         appendLine()
-        val cur = currentStep(recipe, checked)
+        val cur = currentStep(recipe, checked, defs)
         if (cur != null) {
             appendLine("KULLANICI ŞU AN ${cur.first}. ADIMDA: ${cur.second}")
         } else {

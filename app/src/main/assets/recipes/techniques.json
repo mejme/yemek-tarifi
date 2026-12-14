@@ -1,6 +1,30 @@
 {
   "techniques": [
     {
+      "id": "olcu_rehberi",
+      "name": "Ölçü rehberi",
+      "emoji": "📏",
+      "summary": "Tariflerdeki bardak, kaşık ve tutam ölçüleri ne demek?",
+      "description": "Türk tariflerinde ölçüler genelde evdeki bardak ve kaşıklarla verilir. Bu uygulamadaki tüm tarifler aşağıdaki ölçülere göre yazıldı.",
+      "steps": [
+        "SU BARDAĞI: İnce belli değil, düz kenarlı klasik su bardağı. Ağzına kadar dolu ≈ 200 ml.",
+        "ÇAY BARDAĞI: İnce belli çay bardağı, ağzına kadar dolu ≈ 100 ml (su bardağının yarısı).",
+        "YEMEK KAŞIĞI: Çorba içtiğin büyük kaşık (≈ 15 ml). TATLI KAŞIĞI: Orta boy kaşık (≈ 10 ml). ÇAY KAŞIĞI: Çay karıştırdığın küçük kaşık (≈ 5 ml).",
+        "SİLME: Kaşığı malzemeye daldır, çıkarınca üstündeki fazlalığı bıçağın sırtıyla sıyır; kaşığın kenarıyla dümdüz olmalı.",
+        "TEPELEME: Kaşığı daldırıp olduğu gibi çıkar; kaşığın üstünde küçük bir tepe oluşur. Kabaca silmenin 2 katıdır.",
+        "DOLU (sıvılar için): Sıvı yağ, su, limon suyu gibi sıvılar kaşığın ağzına kadar doldurulur; dökülmeyecek kadar.",
+        "TEREYAĞI: '1 tepeleme yemek kaşığı tereyağı' ≈ 20 gram ≈ ceviz büyüklüğünde bir parça. 250 gramlık paketin yaklaşık 12'de biri.",
+        "BİR TUTAM: Baş parmak ile işaret parmağının uçlarıyla tutabildiğin kadar (çok az).",
+        "ÇİMDİK / AZ: Bir tutamdan da az; tadına bakarak artırırsın.",
+        "ADET (sebze): 'Orta boy soğan' yaklaşık yumurtanın 1,5 katı büyüklüğünde, 'orta boy patates' avuç içi büyüklüğündedir."
+      ],
+      "tip": "Ölçmekte zorlanırsan aynı bardak ve kaşıkları hep kullan; tarifler her seferinde aynı tadı verir.",
+      "wiki": [
+        "en:Tablespoon",
+        "en:Cooking weights and measures"
+      ]
+    },
+    {
       "id": "kup_dograma",
       "name": "Küp küp doğrama",
       "emoji": "🔪",
@@ -14,7 +38,11 @@
         "Soğanda kök kısmını kesme; dilimleri bir arada tutar, iş bitince atarsın."
       ],
       "tip": "Bıçağı tutmayan elinin parmak uçlarını içe doğru kıvır (pençe gibi). Bıçak eklemlerine yaslanarak ilerler, parmağını kesmezsin.",
-      "wiki": ["en:Brunoise", "en:Mirepoix (cuisine)", "en:Knife skills"]
+      "wiki": [
+        "en:Brunoise",
+        "en:Mirepoix (cuisine)",
+        "en:Knife skills"
+      ]
     },
     {
       "id": "ince_kiyma_dograma",
@@ -29,7 +57,10 @@
         "Doğradığın yığını toparla, bir elinle bıçağın sırtını bastırıp bıçağı sallayarak birkaç kez daha üzerinden geç."
       ],
       "tip": "Yeşillikleri yemeğe pişmenin sonunda ekle; uzun pişerse rengi kararır, kokusu kaçar.",
-      "wiki": ["en:Parsley", "tr:Maydanoz"]
+      "wiki": [
+        "en:Parsley",
+        "tr:Maydanoz"
+      ]
     },
     {
       "id": "yarim_ay_dograma",
@@ -44,7 +75,10 @@
         "Biber için: sapını kes, içindeki çekirdekleri temizle ve enine ince halkalar halinde doğra."
       ],
       "tip": "Dilimler ne kadar inceyse o kadar çabuk yumuşar.",
-      "wiki": ["en:Onion", "tr:Soğan"]
+      "wiki": [
+        "en:Onion",
+        "tr:Soğan"
+      ]
     },
     {
       "id": "rendeleme",
@@ -58,7 +92,9 @@
         "Sebze küçülünce dur! Son parçayı rendelemeye çalışma, parmağını keser. Kalan küçük parçayı bıçakla doğra."
       ],
       "tip": "Rendelenmiş soğanın suyunu elinle sıkarak çıkarırsan köftelerin dağılmaz.",
-      "wiki": ["en:Grater"]
+      "wiki": [
+        "en:Grater"
+      ]
     },
     {
       "id": "domates_soyma",
@@ -71,7 +107,10 @@
         "Rende yolu: Domatesi ikiye kes, kesik yüzünü rendeye sürt; kabuk elinde kalır.",
         "Haşlama yolu: Domatesin altına bıçakla küçük bir çarpı çiz, 30 saniye kaynar suya at, sonra soğuk suya al. Kabuk çarpıdan kolayca soyulur."
       ],
-      "wiki": ["en:Tomato", "tr:Domates"]
+      "wiki": [
+        "en:Tomato",
+        "tr:Domates"
+      ]
     },
     {
       "id": "sarimsak_ezme",
@@ -86,7 +125,10 @@
         "Sarımsak presin varsa içine koyup sık. Yoksa çok ince doğra, üzerine bir tutam tuz serp ve bıçağın düz yüzüyle tahtaya sürterek ez."
       ],
       "tip": "Sarımsak çok çabuk yanar ve acılaşır; yağa en son ekle ve 30 saniyeden fazla kavurma.",
-      "wiki": ["en:Garlic", "tr:Sarımsak"]
+      "wiki": [
+        "en:Garlic",
+        "tr:Sarımsak"
+      ]
     },
     {
       "id": "kavurma",
@@ -101,7 +143,9 @@
         "Soğan için: kenarları şeffaf ve yumuşak olunca hazırdır (genelde 4-5 dakika)."
       ],
       "tip": "Kararıyor ve acı kokuyorsa ateş fazla yüksektir; ocağı kıs.",
-      "wiki": ["en:Sautéing"]
+      "wiki": [
+        "en:Sautéing"
+      ]
     },
     {
       "id": "un_kavurma",
@@ -115,7 +159,9 @@
         "1-2 dakika sonra hafif kurabiye gibi kokmaya başlayınca hazırdır.",
         "Sıvıyı (su, süt) ekledikten sonra topak kalmaması için hemen karıştır."
       ],
-      "wiki": ["en:Roux"]
+      "wiki": [
+        "en:Roux"
+      ]
     },
     {
       "id": "kaynatma",
@@ -130,7 +176,10 @@
         "Tarifte 'kısık ateşte pişir' yazıyorsa ocağı kıs; yüzeyde küçük küçük kabarcıklar kalmalı."
       ],
       "tip": "Süt ve çorba kaynayınca bir anda taşabilir; o sırada ocağın başından ayrılma.",
-      "wiki": ["en:Boiling", "en:Simmering"]
+      "wiki": [
+        "en:Boiling",
+        "en:Simmering"
+      ]
     },
     {
       "id": "kopuk_alma",
@@ -143,7 +192,9 @@
         "Bir kaşığı yüzeye yatık tutup köpüğü sıyır.",
         "Köpüğü yanında duran bir kaseye at. Köpük bitene kadar 2-3 kez tekrarla."
       ],
-      "wiki": ["en:Skimming (cooking)"]
+      "wiki": [
+        "en:Skimming (cooking)"
+      ]
     },
     {
       "id": "pirinc_yikama",
@@ -158,7 +209,10 @@
         "Su berraklaşana kadar 3-5 kez tekrarla.",
         "Pilav için: ılık suya 1 tatlı kaşığı tuz ekle ve pirinci 20-30 dakika beklet, sonra süz."
       ],
-      "wiki": ["en:Rice", "tr:Pirinç"]
+      "wiki": [
+        "en:Rice",
+        "tr:Pirinç"
+      ]
     },
     {
       "id": "baklagil_islatma",
@@ -173,7 +227,10 @@
         "Pişirmeden önce bu suyu dök, taneleri yıka."
       ],
       "tip": "Unuttuysan: kaynar su dök ve 2-3 saat beklet. Tamamen aynı olmaz ama iş görür.",
-      "wiki": ["en:Chickpea", "en:Common bean"]
+      "wiki": [
+        "en:Chickpea",
+        "en:Common bean"
+      ]
     },
     {
       "id": "demlendirme",
@@ -187,7 +244,9 @@
         "Kapağı tekrar kapat (havlu buharı emer, damlayan su pilavı lapa yapmaz).",
         "15-20 dakika hiç açmadan beklet. Sonra alttan üste hafifçe karıştır."
       ],
-      "wiki": ["en:Pilaf"]
+      "wiki": [
+        "en:Pilaf"
+      ]
     },
     {
       "id": "yogurt_ilistirma",
@@ -202,7 +261,9 @@
         "Şimdi kasedekini tencereye ince ince dökerken tencereyi sürekli karıştır.",
         "Kaynayana kadar aynı yönde karıştırmaya devam et."
       ],
-      "wiki": ["en:Tempering (cooking)"]
+      "wiki": [
+        "en:Tempering (cooking)"
+      ]
     },
     {
       "id": "yogurma",
@@ -217,7 +278,9 @@
         "Hamur için: ele yapışmayan, pürüzsüz ve yumuşak (kulak memesi kıvamı) olana kadar 8-10 dakika yoğur."
       ],
       "tip": "Elin yapışıyorsa ellerini ıslat (köfte) ya da hafif unla (hamur).",
-      "wiki": ["en:Kneading"]
+      "wiki": [
+        "en:Kneading"
+      ]
     },
     {
       "id": "hamur_acma",
@@ -232,7 +295,9 @@
         "Hamur yapışırsa altına ve üstüne az un serp.",
         "İstenen inceliğe (mantı için altındaki tezgahın rengi hafif görünecek kadar) gelene kadar devam et."
       ],
-      "wiki": ["en:Rolling pin"]
+      "wiki": [
+        "en:Rolling pin"
+      ]
     },
     {
       "id": "kizartma",
@@ -248,7 +313,10 @@
         "Altı kızarınca maşa ile çevir; kızaranları kağıt havlu serili tabağa al."
       ],
       "tip": "GÜVENLİK: Yağ alev alırsa ASLA su dökme! Ocağı kapat ve üzerine kapak ya da ıslak bez ört.",
-      "wiki": ["en:Frying", "en:Deep frying"]
+      "wiki": [
+        "en:Frying",
+        "en:Deep frying"
+      ]
     },
     {
       "id": "firin_on_isitma",
@@ -263,7 +331,9 @@
         "Tepsiyi orta rafa koy."
       ],
       "tip": "Sıcak tepsiyi her zaman fırın eldiveniyle tut.",
-      "wiki": ["en:Oven"]
+      "wiki": [
+        "en:Oven"
+      ]
     }
   ]
 }

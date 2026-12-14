@@ -109,7 +109,7 @@ class AssistantViewModel(
         combine(ctx, checkedFlow) { c, checked -> c to checked },
         messages, loading, error, userData.settings
     ) { (c, checked), msgs, load, err, settings ->
-        val cur = c.recipe?.let { prompt.currentStep(it, checked) }
+        val cur = c.recipe?.let { prompt.currentStep(it, checked, c.defs) }
         AssistantUiState(
             messages = msgs,
             loading = load,

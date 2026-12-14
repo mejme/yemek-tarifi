@@ -35,6 +35,9 @@ interface UserDataRepository {
     val settings: Flow<AppSettings>
     suspend fun updateSettings(transform: (AppSettings) -> AppSettings)
 
+    fun note(recipeId: String): Flow<String>
+    suspend fun setNote(recipeId: String, text: String)
+
     fun customPhoto(recipeId: String): Flow<String?>
     suspend fun setCustomPhoto(recipeId: String, path: String?)
 }

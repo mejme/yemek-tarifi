@@ -1,0 +1,788 @@
+{
+  "packId": "tr_pack_02",
+  "schemaVersion": 2,
+  "recipes": [
+    {
+      "id": "tr_haslanmis_yumurta",
+      "name": "Haşlanmış Yumurta (Rafadan, Kayısı, Katı)",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 2,
+      "prepMinutes": 2,
+      "cookMinutes": 10,
+      "emoji": "🥚",
+      "summary": "Mutfağa ilk adım: istediğin kıvamda yumurta haşlamayı öğren.",
+      "tags": ["kahvaltı", "yumurta", "başlangıç"],
+      "wiki": ["tr:Haşlanmış yumurta", "en:Boiled egg"],
+      "video": { "searchQuery": "rafadan kayısı katı yumurta haşlama süresi" },
+      "ingredients": [
+        { "id": "yumurta", "amount": 4, "unit": "adet", "note": "buzdolabından 10 dakika önce çıkar" },
+        { "id": "su", "amount": 4, "unit": "su bardağı", "note": "yumurtaların üstünü 1 parmak geçecek kadar" },
+        { "id": "tuz", "amount": 1, "unit": "silme çay kaşığı", "note": "suya, çatlamasın diye" }
+      ],
+      "sections": [
+        { "title": "Haşlama", "steps": [
+          { "id": "s1", "text": "Yumurtaları ({{yumurta}}) küçük bir tencereye yan yana yatır." },
+          { "id": "s2", "text": "Tencereye {{su}} koy; su yumurtaların üstünü 1 parmak geçmeli. Suya {{tuz}} ekle (yumurta çatlarsa beyazı dışarı akmaz)." },
+          { "id": "s3", "text": "Ocağı yüksek ateşe aç ve suyu [[kaynatma|kaynat]]. Su fokurdamaya başladığı an zamanlayıcıyı kur ve ocağı orta ateşe al." },
+          { "id": "s4", "text": "İstediğin kıvama göre bekle: 🥚 Rafadan (sarısı akışkan) 3 dakika • 🍑 Kayısı (sarısı yumuşak, kremamsı) 6 dakika • 🟡 Katı (sarısı tamamen pişmiş) 9 dakika.", "timerMinutes": 6, "tip": "Zamanlayıcı kayısı kıvamı için 6 dakikaya ayarlı; rafadan için 3, katı için 9 dakikada çıkar." }
+        ]},
+        { "title": "Soğutma ve soyma", "steps": [
+          { "id": "s5", "text": "Süre dolunca tencereyi lavaboya götür ve sıcak suyu dök. Yumurtaların üzerine soğuk musluk suyu aç ve 1-2 dakika soğut." },
+          { "id": "s6", "text": "Katı yumurtayı soymak için tezgaha hafifçe vurarak her yerini çatlat ve kabuğu küt ucundan (hava boşluğunun olduğu yer) başlayarak soy. Rafadan ve kayısıyı yumurtalığa koyup tepesini kaşıkla kırarak ye." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_peynirli_omlet",
+      "name": "Peynirli Omlet",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 1,
+      "prepMinutes": 3,
+      "cookMinutes": 5,
+      "emoji": "🍳",
+      "summary": "5 dakikada yumuşacık, peynirli kahvaltı omleti.",
+      "tags": ["kahvaltı", "yumurta", "vejetaryen"],
+      "wiki": ["tr:Omlet", "en:Omelette"],
+      "video": { "searchQuery": "peynirli omlet nasıl yapılır" },
+      "ingredients": [
+        { "id": "yumurta", "amount": 2, "unit": "adet" },
+        { "id": "beyaz_peynir", "amount": 2, "unit": "tepeleme yemek kaşığı", "note": "elle ufalanmış, yaklaşık 40 gram" },
+        { "id": "sut", "amount": 2, "unit": "yemek kaşığı (dolu)", "optional": true },
+        { "id": "maydanoz", "amount": 2, "unit": "dal", "optional": true },
+        { "id": "tereyagi", "amount": 1, "unit": "silme tatlı kaşığı", "note": "fındık büyüklüğünde" },
+        { "id": "karabiber", "unit": "bir tutam" }
+      ],
+      "sections": [
+        { "title": "Hazırlık", "steps": [
+          { "id": "s1", "text": "Yumurtaları ({{yumurta}}) bir kaseye kır. Kullanıyorsan {{sut}} ekle ve çatalla köpürene kadar 30 saniye çırp.", "tip": "Peynir tuzlu olduğu için omlete tuz koymuyoruz." },
+          { "id": "s2", "text": "Peyniri ({{beyaz_peynir}}) parmaklarınla küçük parçalar halinde ufala. Kullanıyorsan maydanozu ({{maydanoz}}) [[ince_kiyma_dograma|ince kıy]]." }
+        ]},
+        { "title": "Pişirme", "steps": [
+          { "id": "s3", "text": "Küçük bir tavayı orta-kısık ateşe koy ve tavada {{tereyagi}} erit. Tavayı eğip çevirerek yağı her yere yay." },
+          { "id": "s4", "text": "Çırptığın yumurtayı tavaya dök. Tavayı hafifçe sallayarak yumurtanın tabanı kaplamasını sağla." },
+          { "id": "s5", "text": "Kenarları beyazlayıp kurumaya başlayınca (yaklaşık 1,5 dakika) peyniri ve maydanozu omletin bir yarısına serp, üzerine {{karabiber}} ekle.", "timerMinutes": 2 },
+          { "id": "s6", "text": "Spatulayı omletin boş yarısının altına sok ve peynirli yarının üzerine katla (yarım ay şekli). 1 dakika daha pişir ki peynir yumuşasın." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s7", "text": "Spatula ile tabağa kaydır ve domates, salatalık ile sıcak servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_patatesli_yumurta",
+      "name": "Patatesli Yumurta",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 2,
+      "prepMinutes": 10,
+      "cookMinutes": 15,
+      "emoji": "🥔",
+      "summary": "Tavada yumuşayan patatesler ve üzerinde yumurta; doyurucu ve ucuz.",
+      "tags": ["kahvaltı", "yumurta", "vejetaryen"],
+      "wiki": ["tr:Patatesli yumurta", "en:Spanish omelette"],
+      "video": { "searchQuery": "patatesli yumurta tarifi tavada" },
+      "ingredients": [
+        { "id": "patates", "amount": 2, "unit": "adet", "note": "orta boy" },
+        { "id": "yumurta", "amount": 3, "unit": "adet" },
+        { "id": "sivi_yag", "amount": 3, "unit": "yemek kaşığı (dolu)" },
+        { "id": "tuz", "amount": 1, "unit": "silme çay kaşığı" },
+        { "id": "karabiber", "unit": "bir tutam" },
+        { "id": "pul_biber", "unit": "bir tutam", "optional": true }
+      ],
+      "sections": [
+        { "title": "Patatesleri pişir", "steps": [
+          { "id": "s1", "text": "Patatesleri ({{patates}}) soy, yıka ve [[kup_dograma|küçük küpler halinde doğra]] (nohuttan biraz büyük). Kağıt havluyla kurula." },
+          { "id": "s2", "text": "Tavaya {{sivi_yag}} koy ve orta ateşte 1 dakika ısıt. Patatesleri ekle." },
+          { "id": "s3", "text": "Tavanın kapağını kapat ve ara ara karıştırarak patatesler yumuşayıp kenarları hafif kızarana kadar pişir.", "timerMinutes": 10 },
+          { "id": "s4", "text": "Kontrol: bir patatesi çatalla ez; kolayca eziliyorsa olmuştur. Patateslerin üzerine {{tuz}} serp." }
+        ]},
+        { "title": "Yumurta", "steps": [
+          { "id": "s5", "text": "Yumurtaları ({{yumurta}}) bir kaseye kırıp çatalla hafifçe çırp ve patateslerin üzerine dök." },
+          { "id": "s6", "text": "Tahta kaşıkla 2-3 kez yavaşça karıştır. Yumurta pişip hâlâ hafif nemliyken ocağı kapat.", "timerMinutes": 2 }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s7", "text": "Üzerine {{karabiber}} ve istersen {{pul_biber}} serp, sıcak servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_kasarli_tost",
+      "name": "Tavada Kaşarlı Tost",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 1,
+      "prepMinutes": 2,
+      "cookMinutes": 6,
+      "emoji": "🥪",
+      "summary": "Tost makinesi olmadan, tavada çıtır çıtır kaşarlı tost.",
+      "tags": ["kahvaltı", "atıştırmalık", "pratik"],
+      "wiki": ["tr:Tost", "en:Toasted sandwich"],
+      "video": { "searchQuery": "tavada kaşarlı tost nasıl yapılır" },
+      "ingredients": [
+        { "id": "ekmek", "amount": 2, "unit": "dilim", "note": "tost ekmeği veya normal ekmek" },
+        { "id": "kasar", "amount": 2, "unit": "dilim", "note": "yaklaşık 40 gram" },
+        { "id": "tereyagi", "amount": 1, "unit": "silme tatlı kaşığı", "note": "fındık büyüklüğünde, yumuşamış" }
+      ],
+      "sections": [
+        { "title": "Hazırlık", "steps": [
+          { "id": "s1", "text": "Ekmek dilimlerinden ({{ekmek}}) birinin üzerine kaşarı ({{kasar}}) yerleştir, diğer dilimi üstüne kapat." },
+          { "id": "s2", "text": "Tereyağının ({{tereyagi}}) yarısını tostun üst yüzüne bıçakla ince ince sür." }
+        ]},
+        { "title": "Pişirme", "steps": [
+          { "id": "s3", "text": "Tavayı orta-kısık ateşte 1 dakika ısıt. Tostu yağlı yüzü alta gelecek şekilde tavaya koy." },
+          { "id": "s4", "text": "Kalan tereyağını üstte kalan yüze sür. Tostun üzerine bir tabak koyup hafifçe bastır (makine gibi yassılaşsın).", "tip": "Tabak yerine küçük bir tencere de koyabilirsin." },
+          { "id": "s5", "text": "Altı altın sarısı olana kadar pişir, sonra spatula ile çevir.", "timerMinutes": 3 },
+          { "id": "s6", "text": "Diğer yüzünü de aynı şekilde bastırarak kaşar eriyene kadar pişir.", "timerMinutes": 3 }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s7", "text": "Çapraz ikiye kes ve sıcak servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_firinda_baharatli_patates",
+      "name": "Fırında Baharatlı Patates",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 4,
+      "prepMinutes": 10,
+      "cookMinutes": 40,
+      "emoji": "🥔",
+      "summary": "Kızartma yağı olmadan dışı çıtır, içi yumuşak patates.",
+      "tags": ["yan yemek", "fırın", "vejetaryen"],
+      "wiki": ["en:Roast potatoes", "en:Potato wedges"],
+      "video": { "searchQuery": "fırında baharatlı elma dilim patates" },
+      "ingredients": [
+        { "id": "patates", "amount": 4, "unit": "adet", "note": "orta boy" },
+        { "id": "zeytinyagi", "amount": 3, "unit": "yemek kaşığı (dolu)" },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "karabiber", "amount": 0.5, "unit": "silme çay kaşığı" },
+        { "id": "pul_biber", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "kekik", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "sarimsak", "amount": 2, "unit": "diş", "optional": true }
+      ],
+      "sections": [
+        { "title": "Hazırlık", "steps": [
+          { "id": "s1", "text": "[[firin_on_isitma|Fırını 200°C'ye ısıtmaya başla]].", "timerMinutes": 10 },
+          { "id": "s2", "text": "Patatesleri ({{patates}}) iyice fırçalayarak yıka (kabuğuyla pişecek). Önce boyuna ikiye, sonra her yarıyı 3-4 uzun dilime (elma dilim) kes." },
+          { "id": "s3", "text": "Patatesleri kağıt havluyla iyice kurula; kuru patates daha çıtır olur." },
+          { "id": "s4", "text": "Geniş bir kasede patatesleri {{zeytinyagi}}, {{tuz}}, {{karabiber}}, {{pul_biber}}, {{kekik}} ve kullanıyorsan ezilmiş sarımsakla ({{sarimsak}}) karıştır; her dilim yağa bulansın." }
+        ]},
+        { "title": "Fırınlama", "steps": [
+          { "id": "s5", "text": "Fırın tepsisine yağlı kağıt ser. Patatesleri kabuk tarafı alta gelecek şekilde, birbirine değmeden tek sıra diz.", "tip": "Üst üste binen patatesler kızarmaz, haşlanmış gibi olur." },
+          { "id": "s6", "text": "Orta rafta pişir.", "timerMinutes": 20 },
+          { "id": "s7", "text": "Fırın eldiveniyle tepsiyi çıkar, patatesleri spatula ile çevir ve üzerleri kızarana kadar pişirmeye devam et.", "timerMinutes": 20 },
+          { "id": "s8", "text": "Kontrol: çatal kolayca batmalı, kenarları kızarmış olmalı." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s9", "text": "Sıcakken yoğurt veya ketçapla servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_salcali_makarna",
+      "name": "Salçalı Makarna",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 3,
+      "prepMinutes": 2,
+      "cookMinutes": 15,
+      "emoji": "🍝",
+      "summary": "Öğrenci evlerinin efsanesi: tereyağlı, salçalı, 15 dakikalık makarna.",
+      "tags": ["makarna", "pratik", "vejetaryen"],
+      "wiki": ["tr:Makarna", "en:Pasta"],
+      "video": { "searchQuery": "salçalı makarna tarifi" },
+      "ingredients": [
+        { "id": "makarna", "amount": 250, "unit": "gram", "note": "yarım paket, kalem veya burgu" },
+        { "id": "su", "amount": 10, "unit": "su bardağı", "note": "yaklaşık 2 litre" },
+        { "id": "tuz", "amount": 1, "unit": "tepeleme tatlı kaşığı" },
+        { "id": "tereyagi", "amount": 1, "unit": "tepeleme yemek kaşığı", "note": "ceviz büyüklüğünde" },
+        { "id": "sivi_yag", "amount": 1, "unit": "yemek kaşığı (dolu)" },
+        { "id": "salca_domates", "amount": 1, "unit": "tepeleme yemek kaşığı" },
+        { "id": "pul_biber", "amount": 1, "unit": "silme çay kaşığı", "optional": true },
+        { "id": "kasar", "amount": 3, "unit": "tepeleme yemek kaşığı", "note": "rendelenmiş", "optional": true }
+      ],
+      "sections": [
+        { "title": "Makarnayı haşla", "steps": [
+          { "id": "s1", "text": "Büyük bir tencereye {{su}} koy ve yüksek ateşte [[kaynatma|kaynat]]." },
+          { "id": "s2", "text": "Su kaynayınca {{tuz}} ekle, sonra makarnayı ({{makarna}}) dök ve hemen karıştır ki birbirine yapışmasın." },
+          { "id": "s3", "text": "Ara ara karıştırarak paketin üzerinde yazan süre kadar haşla (genelde 8-10 dakika).", "timerMinutes": 9, "tip": "Bir tane alıp ısır: yumuşak ama hafif diri olmalı." },
+          { "id": "s4", "text": "Süzgeci lavaboya koy ve makarnayı süz. Süzmeden önce bir kupayla yarım su bardağı makarna suyunu ayır." }
+        ]},
+        { "title": "Sos", "steps": [
+          { "id": "s5", "text": "Aynı tencereyi orta ateşe koy, {{tereyagi}} ve {{sivi_yag}} koyup erit." },
+          { "id": "s6", "text": "Tencereye {{salca_domates}} ve kullanıyorsan {{pul_biber}} ekle, 1 dakika karıştırarak [[kavurma|kavur]]." },
+          { "id": "s7", "text": "Ayırdığın makarna suyunu ekle ve salçayı eritmek için karıştır." },
+          { "id": "s8", "text": "Makarnayı tencereye geri koy ve sos her yere bulaşana kadar 1 dakika karıştır." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s9", "text": "Tabaklara al; istersen üzerine kaşar ({{kasar}}) serp." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_sehriye_corbasi",
+      "name": "Domatesli Şehriye Çorbası",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 4,
+      "prepMinutes": 3,
+      "cookMinutes": 15,
+      "emoji": "🍜",
+      "summary": "Limonlu, hafif, çocukluk tadında 15 dakikalık çorba.",
+      "tags": ["çorba", "pratik", "vejetaryen"],
+      "wiki": ["tr:Şehriye çorbası", "en:Noodle soup"],
+      "video": { "searchQuery": "domatesli şehriye çorbası tarifi" },
+      "ingredients": [
+        { "id": "sehriye", "amount": 0.5, "unit": "su bardağı" },
+        { "id": "tereyagi", "amount": 1, "unit": "tepeleme yemek kaşığı", "note": "ceviz büyüklüğünde" },
+        { "id": "salca_domates", "amount": 1, "unit": "silme yemek kaşığı" },
+        { "id": "su", "amount": 6, "unit": "su bardağı", "note": "sıcak" },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "karabiber", "unit": "bir tutam" },
+        { "id": "limon", "amount": 0.5, "unit": "adet", "note": "servis için" },
+        { "id": "maydanoz", "amount": 3, "unit": "dal", "optional": true }
+      ],
+      "sections": [
+        { "title": "Pişirme", "steps": [
+          { "id": "s1", "text": "Tencerede {{tereyagi}} orta ateşte erit." },
+          { "id": "s2", "text": "Şehriyeyi ({{sehriye}}) ekle ve sürekli karıştırarak hafif pembeleşene kadar [[kavurma|kavur]].", "timerMinutes": 2 },
+          { "id": "s3", "text": "Tencereye {{salca_domates}} ekle, 30 saniye karıştır." },
+          { "id": "s4", "text": "Üzerine {{su}} dök, {{tuz}} ve {{karabiber}} ekle." },
+          { "id": "s5", "text": "[[kaynatma|Kaynayınca]] ocağı kıs ve şehriyeler yumuşayana kadar pişir.", "timerMinutes": 10 }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s6", "text": "Kullanıyorsan maydanozu ({{maydanoz}}) [[ince_kiyma_dograma|ince kıy]] ve çorbanın üzerine serp." },
+          { "id": "s7", "text": "Kaselere koy ve limonu ({{limon}}) dilimleyip yanında servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_patates_salatasi",
+      "name": "Patates Salatası",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 4,
+      "prepMinutes": 15,
+      "cookMinutes": 25,
+      "emoji": "🥗",
+      "summary": "Zeytinyağlı, limonlu, yeşillikli klasik ev usulü patates salatası.",
+      "tags": ["salata", "vejetaryen", "çay saati"],
+      "wiki": ["en:Potato salad"],
+      "video": { "searchQuery": "zeytinyağlı patates salatası tarifi" },
+      "ingredients": [
+        { "id": "patates", "amount": 4, "unit": "adet", "note": "orta boy" },
+        { "id": "yesil_sogan", "amount": 4, "unit": "dal" },
+        { "id": "maydanoz", "amount": 0.5, "unit": "demet" },
+        { "id": "dereotu", "amount": 3, "unit": "dal", "optional": true },
+        { "id": "zeytinyagi", "amount": 3, "unit": "yemek kaşığı (dolu)" },
+        { "id": "limon", "amount": 1, "unit": "adet", "note": "suyu" },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "pul_biber", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "sumak", "amount": 1, "unit": "silme çay kaşığı", "optional": true }
+      ],
+      "sections": [
+        { "title": "Patatesleri haşla", "steps": [
+          { "id": "s1", "text": "Patatesleri ({{patates}}) kabuklarıyla yıka ve tencereye koy. Üzerini 2 parmak geçecek kadar su ekle." },
+          { "id": "s2", "text": "[[kaynatma|Kaynayınca]] ocağı orta ateşe al ve patatesler yumuşayana kadar haşla.", "timerMinutes": 25 },
+          { "id": "s3", "text": "Kontrol: bıçağı patatese batır; hiç direnmeden giriyorsa olmuştur. Suyunu dök ve elini yakmayacak kadar soğumasını bekle." },
+          { "id": "s4", "text": "Kabukları elle veya bıçakla soy ve patatesleri [[kup_dograma|iri küpler halinde doğra]]." }
+        ]},
+        { "title": "Karıştırma", "steps": [
+          { "id": "s5", "text": "Taze soğanları ({{yesil_sogan}}) ince halkalar halinde doğra. Maydanozu ({{maydanoz}}) ve kullanıyorsan dereotunu ({{dereotu}}) [[ince_kiyma_dograma|ince ince kıy]]." },
+          { "id": "s6", "text": "Limonu ({{limon}}) sık. Bir bardakta {{zeytinyagi}}, limon suyu, {{tuz}}, {{pul_biber}} ve kullanıyorsan {{sumak}} çatalla karıştır." },
+          { "id": "s7", "text": "Patatesleri ve yeşillikleri geniş bir kaseye al, sosu dök ve patatesleri ezmeden kaşıkla yavaşça karıştır." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s8", "text": "Ilık ya da soğuk servis et. Buzdolabında 2 gün saklanır." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_havuc_tarator",
+      "name": "Yoğurtlu Havuç Tarator",
+      "cuisine": "tr",
+      "difficulty": "COK_KOLAY",
+      "servings": 4,
+      "prepMinutes": 10,
+      "cookMinutes": 5,
+      "emoji": "🥕",
+      "summary": "Sotelenmiş havuç, sarımsaklı yoğurt; renkli ve kolay meze.",
+      "tags": ["meze", "vejetaryen", "yoğurt"],
+      "wiki": ["en:Carrot", "tr:Havuç"],
+      "video": { "searchQuery": "yoğurtlu havuç tarator tarifi" },
+      "ingredients": [
+        { "id": "havuc", "amount": 3, "unit": "adet", "note": "orta boy" },
+        { "id": "zeytinyagi", "amount": 2, "unit": "yemek kaşığı (dolu)" },
+        { "id": "yogurt", "amount": 1.5, "unit": "su bardağı", "note": "mümkünse süzme yoğurt" },
+        { "id": "sarimsak", "amount": 1, "unit": "diş" },
+        { "id": "tuz", "amount": 1, "unit": "silme çay kaşığı" },
+        { "id": "ceviz", "amount": 2, "unit": "tepeleme yemek kaşığı", "note": "kırılmış", "optional": true }
+      ],
+      "sections": [
+        { "title": "Havuçlar", "steps": [
+          { "id": "s1", "text": "Havuçların ({{havuc}}) kabuğunu soyacakla soy, uçlarını kes ve [[rendeleme|rendenin kalın yüzüyle rendele]]." },
+          { "id": "s2", "text": "Tavaya {{zeytinyagi}} koy, orta ateşte ısıt. Havuçları ekle ve yumuşayıp rengi koyulaşana kadar karıştırarak [[kavurma|kavur]].", "timerMinutes": 5 },
+          { "id": "s3", "text": "Havuçları bir tabağa al ve tamamen soğumasını bekle.", "tip": "Sıcak havuç yoğurdu sulandırır; acele etme." }
+        ]},
+        { "title": "Yoğurtlu karışım", "steps": [
+          { "id": "s4", "text": "Sarımsağı ({{sarimsak}}) [[sarimsak_ezme|ez]]. Bir kasede yoğurdu ({{yogurt}}), sarımsağı ve {{tuz}} pürüzsüz olana kadar çırp." },
+          { "id": "s5", "text": "Soğuyan havuçları yoğurda ekle ve karıştır." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s6", "text": "Servis tabağına al, kullanıyorsan üzerine cevizi ({{ceviz}}) serp. Buzdolabında 15 dakika soğutursan daha lezzetli olur.", "timerMinutes": 15 }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_cilbir",
+      "name": "Çılbır",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 2,
+      "prepMinutes": 5,
+      "cookMinutes": 10,
+      "emoji": "🍳",
+      "summary": "Sarımsaklı yoğurt üzerinde poşe yumurta ve kızgın tereyağı. Osmanlı'dan kalma kahvaltı.",
+      "tags": ["kahvaltı", "yumurta", "yoğurt"],
+      "wiki": ["tr:Çılbır", "en:Çılbır"],
+      "video": { "searchQuery": "çılbır tarifi poşe yumurta" },
+      "ingredients": [
+        { "id": "yogurt", "amount": 1, "unit": "su bardağı", "note": "oda sıcaklığında" },
+        { "id": "sarimsak", "amount": 1, "unit": "diş" },
+        { "id": "su", "amount": 6, "unit": "su bardağı" },
+        { "id": "sirke", "amount": 2, "unit": "yemek kaşığı (dolu)" },
+        { "id": "tuz", "amount": 1, "unit": "silme çay kaşığı" },
+        { "id": "yumurta", "amount": 4, "unit": "adet", "note": "taze olsun" },
+        { "id": "tereyagi", "amount": 1, "unit": "tepeleme yemek kaşığı", "note": "ceviz büyüklüğünde" },
+        { "id": "pul_biber", "amount": 1, "unit": "silme çay kaşığı" }
+      ],
+      "sections": [
+        { "title": "Yoğurt", "steps": [
+          { "id": "s1", "text": "Sarımsağı ({{sarimsak}}) [[sarimsak_ezme|ez]] ve yoğurtla ({{yogurt}}) karıştır. İki derin tabağa paylaştır." }
+        ]},
+        { "title": "Poşe yumurta", "steps": [
+          { "id": "s2", "text": "Geniş, alçak bir tencereye {{su}} koy, {{sirke}} ve {{tuz}} ekle ve [[kaynatma|kaynat]].", "tip": "Sirke yumurta beyazının dağılmadan toparlanmasını sağlar." },
+          { "id": "s3", "text": "Yumurtaları ({{yumurta}}) birer birer küçük çay bardaklarına kır (her bardağa bir yumurta)." },
+          { "id": "s4", "text": "Ocağı kısık ateşe al; su artık fokurdamamalı, sadece dipten küçük kabarcıklar çıkmalı." },
+          { "id": "s5", "text": "Bir kaşıkla suyu hızlıca çevirerek ortada girdap oluştur. Bardağı suya iyice yaklaştırıp ilk yumurtayı girdabın ortasına yavaşça bırak." },
+          { "id": "s6", "text": "Yumurtayı pişir: beyazı tamamen beyazlamalı, sarısı yumuşak kalmalı.", "timerMinutes": 3 },
+          { "id": "s7", "text": "Delikli kepçeyle yumurtayı çıkar, kepçenin altını kağıt havluya değdirerek suyunu al ve yoğurdun üzerine koy. Diğer yumurtalar için tekrarla (aynı anda 2 tane pişirebilirsin)." }
+        ]},
+        { "title": "Sos ve servis", "steps": [
+          { "id": "s8", "text": "Küçük bir tavada {{tereyagi}} erit ve köpürmeye başlayınca ocağı kapat. {{pul_biber}} ekleyip karıştır." },
+          { "id": "s9", "text": "Biberli tereyağını yumurtaların üzerine gezdir ve ekmekle hemen servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_domates_corbasi",
+      "name": "Domates Çorbası",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 4,
+      "prepMinutes": 10,
+      "cookMinutes": 25,
+      "emoji": "🍅",
+      "summary": "Kaşarlı, kremamsı, ekşimsi; soğuk günlerin kırmızı çorbası.",
+      "tags": ["çorba", "vejetaryen"],
+      "wiki": ["tr:Domates çorbası", "en:Tomato soup"],
+      "video": { "searchQuery": "domates çorbası tarifi" },
+      "ingredients": [
+        { "id": "domates", "amount": 5, "unit": "adet", "note": "olgun" },
+        { "id": "tereyagi", "amount": 2, "unit": "tepeleme yemek kaşığı", "note": "yaklaşık 40 gram" },
+        { "id": "un", "amount": 2, "unit": "silme yemek kaşığı" },
+        { "id": "salca_domates", "amount": 1, "unit": "silme yemek kaşığı" },
+        { "id": "su", "amount": 4, "unit": "su bardağı", "note": "sıcak" },
+        { "id": "sut", "amount": 1, "unit": "su bardağı", "optional": true },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "karabiber", "unit": "bir tutam" },
+        { "id": "kasar", "amount": 4, "unit": "tepeleme yemek kaşığı", "note": "rendelenmiş, servis için", "optional": true }
+      ],
+      "sections": [
+        { "title": "Hazırlık", "steps": [
+          { "id": "s1", "text": "Domatesleri ({{domates}}) ikiye kes ve [[rendeleme|rendele]]; kabukları elinde kalır, onları at." }
+        ]},
+        { "title": "Pişirme", "steps": [
+          { "id": "s2", "text": "Tencerede {{tereyagi}} orta ateşte erit. Tencereye {{un}} ekle ve 1-2 dakika sürekli karıştırarak [[un_kavurma|kavur]]." },
+          { "id": "s3", "text": "Tencereye {{salca_domates}} ekle, 30 saniye karıştır." },
+          { "id": "s4", "text": "Rendelediğin domatesleri ekle ve topak kalmaması için hızlıca karıştır. 5 dakika pişir.", "timerMinutes": 5 },
+          { "id": "s5", "text": "Üzerine {{su}} dök, {{tuz}} ve {{karabiber}} ekle. [[kaynatma|Kaynayınca]] ocağı kıs ve kapağı aralık pişir.", "timerMinutes": 15 },
+          { "id": "s6", "text": "Kullanıyorsan sütü ({{sut}}) yavaşça ekle ve sürekli karıştırarak bir taşım kaynat (bir kez kabarıp kaynaması yeterli)." },
+          { "id": "s7", "text": "İstersen el blenderinden geçirerek pürüzsüz yap." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s8", "text": "Kaselere koy ve üzerine rendelenmiş kaşar ({{kasar}}) serp." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_patates_kizartmasi",
+      "name": "Patates Kızartması",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 3,
+      "prepMinutes": 15,
+      "cookMinutes": 15,
+      "emoji": "🍟",
+      "summary": "Dışı çıtır, içi yumuşak; iki aşamalı kızartma sırrıyla.",
+      "tags": ["yan yemek", "atıştırmalık", "vejetaryen"],
+      "wiki": ["tr:Patates kızartması", "en:French fries"],
+      "video": { "searchQuery": "çıtır patates kızartması nasıl yapılır" },
+      "ingredients": [
+        { "id": "patates", "amount": 4, "unit": "adet", "note": "orta boy" },
+        { "id": "sivi_yag", "amount": 2, "unit": "su bardağı", "note": "tavada 2 parmak yükseklik" },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı" }
+      ],
+      "sections": [
+        { "title": "Hazırlık", "steps": [
+          { "id": "s1", "text": "Patatesleri ({{patates}}) soy ve yıka. Önce 1 santim kalınlığında dilimler, sonra her dilimi 1 santimlik çubuklar halinde kes." },
+          { "id": "s2", "text": "Çubukları soğuk suya koy ve nişastası çıksın diye beklet.", "timerMinutes": 15 },
+          { "id": "s3", "text": "Süz ve kağıt havlu ya da temiz bir bezle her yerini çok iyi kurula.", "tip": "Islak patates kızgın yağı sıçratır ve çıtır olmaz." }
+        ]},
+        { "title": "İki aşamada kızartma", "steps": [
+          { "id": "s4", "text": "Derin bir tavaya {{sivi_yag}} koy ve orta ateşte ısıt ([[kizartma|ısı testini yap]])." },
+          { "id": "s5", "text": "Patateslerin yarısını yağa bırak. Renk almadan yumuşayana kadar pişir, sonra kevgirle kağıt havlulu tabağa al. Kalanı için tekrarla.", "timerMinutes": 5 },
+          { "id": "s6", "text": "Ocağı yüksek ateşe al, yağ biraz daha ısınsın (1-2 dakika)." },
+          { "id": "s7", "text": "Patatesleri yine yarım yarım yağa at ve altın sarısı, çıtır olana kadar kızart.", "timerMinutes": 3 },
+          { "id": "s8", "text": "Kağıt havlulu tabağa al ve sıcakken {{tuz}} serp." }
+        ]},
+        { "title": "Güvenlik", "steps": [
+          { "id": "s9", "text": "Ocağı kapat. Kızgın yağı tavada tamamen soğumaya bırak; sıcakken taşımaya çalışma." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_kiymali_patates",
+      "name": "Kıymalı Patates Yemeği",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 4,
+      "prepMinutes": 15,
+      "cookMinutes": 30,
+      "emoji": "🥘",
+      "summary": "Salçalı, kıymalı, sulu patates; ekmek banmalık ev yemeği.",
+      "tags": ["ana yemek", "kıyma"],
+      "wiki": ["tr:Patates yemeği", "en:Potato"],
+      "video": { "searchQuery": "kıymalı patates yemeği tarifi" },
+      "ingredients": [
+        { "id": "patates", "amount": 4, "unit": "adet", "note": "orta boy" },
+        { "id": "kiyma", "amount": 200, "unit": "gram" },
+        { "id": "sogan", "amount": 1, "unit": "adet", "note": "orta boy" },
+        { "id": "sivri_biber", "amount": 2, "unit": "adet" },
+        { "id": "salca_domates", "amount": 1, "unit": "tepeleme yemek kaşığı" },
+        { "id": "sivi_yag", "amount": 3, "unit": "yemek kaşığı (dolu)" },
+        { "id": "su", "amount": 2, "unit": "su bardağı", "note": "sıcak" },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "karabiber", "unit": "bir tutam" },
+        { "id": "pul_biber", "amount": 1, "unit": "silme çay kaşığı" }
+      ],
+      "sections": [
+        { "title": "Hazırlık", "steps": [
+          { "id": "s1", "text": "Patatesleri ({{patates}}) soy, yıka ve [[kup_dograma|iri küpler halinde doğra]]. Kararmasın diye soğuk suda beklet." },
+          { "id": "s2", "text": "Soğanı ({{sogan}}) [[kup_dograma|küçük küp doğra]], biberleri ({{sivri_biber}}) çekirdeklerini temizleyip küçük doğra." }
+        ]},
+        { "title": "Pişirme", "steps": [
+          { "id": "s3", "text": "Tencereye {{sivi_yag}} koy ve orta ateşte ısıt. Kıymayı ({{kiyma}}) ekle ve tahta kaşıkla ufalayarak suyunu çekene kadar [[kavurma|kavur]].", "timerMinutes": 7 },
+          { "id": "s4", "text": "Soğanı ekle, 3 dakika kavur. Biberleri ekle, 2 dakika daha kavur." },
+          { "id": "s5", "text": "Tencereye {{salca_domates}} ekle, 1 dakika karıştır." },
+          { "id": "s6", "text": "Patatesleri süzüp ekle ve 2 dakika karıştır. Üzerine {{su}} dök, {{tuz}}, {{karabiber}} ve {{pul_biber}} ekle." },
+          { "id": "s7", "text": "[[kaynatma|Kaynayınca]] ocağı kıs, kapağı kapat ve patatesler yumuşayana kadar pişir.", "timerMinutes": 20 },
+          { "id": "s8", "text": "Kontrol: bir patatese çatal batır, kolayca giriyorsa olmuştur." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s9", "text": "10 dakika dinlendirip pilav veya yoğurtla servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_ispanak_yemegi",
+      "name": "Pirinçli Ispanak Yemeği",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 4,
+      "prepMinutes": 20,
+      "cookMinutes": 25,
+      "emoji": "🥬",
+      "summary": "Yoğurtla harika giden, hafif ve sağlıklı ıspanak.",
+      "tags": ["sebze yemeği", "vejetaryen", "kış"],
+      "wiki": ["tr:Ispanak", "en:Spinach"],
+      "video": { "searchQuery": "pirinçli ıspanak yemeği tarifi" },
+      "ingredients": [
+        { "id": "ispanak", "amount": 1, "unit": "kilogram", "note": "yaklaşık 1 büyük bağ" },
+        { "id": "sogan", "amount": 1, "unit": "adet", "note": "orta boy" },
+        { "id": "pirinc", "amount": 3, "unit": "tepeleme yemek kaşığı" },
+        { "id": "salca_domates", "amount": 1, "unit": "silme yemek kaşığı" },
+        { "id": "zeytinyagi", "amount": 3, "unit": "yemek kaşığı (dolu)" },
+        { "id": "su", "amount": 1, "unit": "su bardağı", "note": "sıcak" },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "pul_biber", "amount": 1, "unit": "silme çay kaşığı" },
+        { "id": "yogurt", "amount": 1, "unit": "su bardağı", "note": "servis için", "optional": true }
+      ],
+      "sections": [
+        { "title": "Ispanağı temizle", "steps": [
+          { "id": "s1", "text": "Ispanağın ({{ispanak}}) köklerini ve sararmış yapraklarını kes, at." },
+          { "id": "s2", "text": "Lavaboyu ya da geniş bir kabı suyla doldur, ıspanakları içine at ve elinle çalkala. Çamur dibe çöker; ıspanakları sudan elinle al (suyu dökme, çamur tekrar bulaşır). Su berrak kalana kadar 3-4 kez tekrarla.", "tip": "Ispanakta toprak çok olur; iyi yıkanmazsa yemek kumlu olur." },
+          { "id": "s3", "text": "Ispanakları 3-4 santimlik parçalar halinde kaba kaba doğra. Pirinci ({{pirinc}}) yıka." }
+        ]},
+        { "title": "Pişirme", "steps": [
+          { "id": "s4", "text": "Soğanı ({{sogan}}) [[kup_dograma|küçük küp doğra]]. Geniş tencereye {{zeytinyagi}} koy ve soğanı yumuşayana kadar [[kavurma|kavur]].", "timerMinutes": 4 },
+          { "id": "s5", "text": "Tencereye {{salca_domates}} ekle, 1 dakika karıştır." },
+          { "id": "s6", "text": "Ispanakları tencereye ekle. İlk anda tencere taşacak gibi görünür; kapağı kapat, 2-3 dakikada ıspanak söner. Bir kez karıştır." },
+          { "id": "s7", "text": "Pirinci, {{su}}, {{tuz}} ve {{pul_biber}} ekle. Kapağı kapat ve kısık ateşte pirinçler yumuşayana kadar pişir.", "timerMinutes": 20 }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s8", "text": "Ilık olarak, üzerine yoğurtla ({{yogurt}}) servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_mucver",
+      "name": "Kabak Mücveri",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 4,
+      "prepMinutes": 20,
+      "cookMinutes": 20,
+      "emoji": "🥒",
+      "summary": "Peynirli, dereotlu kabak köftesi; dışı çıtır içi yumuşak.",
+      "tags": ["meze", "vejetaryen", "yaz"],
+      "wiki": ["tr:Mücver", "en:Mücver"],
+      "video": { "searchQuery": "kabak mücver tarifi" },
+      "ingredients": [
+        { "id": "kabak", "amount": 3, "unit": "adet", "note": "orta boy" },
+        { "id": "yumurta", "amount": 2, "unit": "adet" },
+        { "id": "un", "amount": 5, "unit": "tepeleme yemek kaşığı" },
+        { "id": "beyaz_peynir", "amount": 100, "unit": "gram", "note": "kibrit kutusunun 2 katı kadar" },
+        { "id": "dereotu", "amount": 0.5, "unit": "demet" },
+        { "id": "yesil_sogan", "amount": 3, "unit": "dal" },
+        { "id": "tuz", "amount": 0.5, "unit": "silme tatlı kaşığı" },
+        { "id": "karabiber", "unit": "bir tutam" },
+        { "id": "sivi_yag", "amount": 1, "unit": "su bardağı", "note": "kızartmak için" }
+      ],
+      "sections": [
+        { "title": "Kabakları hazırla", "steps": [
+          { "id": "s1", "text": "Kabakların ({{kabak}}) uçlarını kes, kabuklarını soyacakla soy ve [[rendeleme|rendenin kalın yüzüyle rendele]]." },
+          { "id": "s2", "text": "Rendelediğin kabağa 1 tutam tuz serp, karıştır ve 10 dakika beklet; kabak suyunu salar.", "timerMinutes": 10 },
+          { "id": "s3", "text": "Kabağı avuç avuç alıp iki elinle sıkarak suyunu iyice çıkar ve geniş bir kaseye koy.", "tip": "Suyu iyi sıkılmazsa mücver tavada dağılır." }
+        ]},
+        { "title": "Harç", "steps": [
+          { "id": "s4", "text": "Dereotunu ({{dereotu}}) [[ince_kiyma_dograma|ince kıy]], taze soğanları ({{yesil_sogan}}) ince halkalar halinde doğra, peyniri ({{beyaz_peynir}}) çatalla ez." },
+          { "id": "s5", "text": "Kabağın üzerine yumurtaları ({{yumurta}}) kır. Peynir, yeşillikler, {{tuz}} ve {{karabiber}} ekle." },
+          { "id": "s6", "text": "Unu ({{un}}) ekle ve kaşıkla karıştır. Kıvam: kaşıktan yavaşça düşen koyu bir boza gibi olmalı. Çok suluysa 1 yemek kaşığı daha un ekle." }
+        ]},
+        { "title": "Kızartma", "steps": [
+          { "id": "s7", "text": "Tavaya {{sivi_yag}} koy (dibi yaklaşık yarım parmak kaplasın) ve orta ateşte [[kizartma|ısıt]]." },
+          { "id": "s8", "text": "Harçtan bir yemek kaşığı alıp tavaya bırak ve kaşığın arkasıyla hafifçe yay. Tavaya aralıklı 4-5 tane koy." },
+          { "id": "s9", "text": "Altı kızarınca (2-3 dakika) çatal ve kaşıkla çevir, diğer yüzünü de kızart.", "timerMinutes": 3 },
+          { "id": "s10", "text": "Kağıt havlulu tabağa al. Harç bitene kadar tekrarla." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s11", "text": "Sarımsaklı yoğurtla ılık servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_sigara_boregi",
+      "name": "Peynirli Sigara Böreği",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 4,
+      "prepMinutes": 20,
+      "cookMinutes": 15,
+      "emoji": "🥟",
+      "summary": "Hazır yufkayla, çay saatinin çıtır yıldızı. Yaklaşık 24 adet.",
+      "tags": ["çay saati", "börek", "atıştırmalık"],
+      "wiki": ["tr:Sigara böreği", "en:Sigara böreği"],
+      "video": { "searchQuery": "sigara böreği nasıl sarılır" },
+      "ingredients": [
+        { "id": "yufka", "amount": 2, "unit": "adet", "note": "hazır börek yufkası" },
+        { "id": "beyaz_peynir", "amount": 200, "unit": "gram" },
+        { "id": "maydanoz", "amount": 0.5, "unit": "demet" },
+        { "id": "su", "amount": 3, "unit": "yemek kaşığı (dolu)", "note": "uçları yapıştırmak için" },
+        { "id": "sivi_yag", "amount": 2, "unit": "su bardağı", "note": "kızartmak için" }
+      ],
+      "sections": [
+        { "title": "İç harcı", "steps": [
+          { "id": "s1", "text": "Peyniri ({{beyaz_peynir}}) bir kasede çatalla ez. Maydanozu ({{maydanoz}}) [[ince_kiyma_dograma|ince kıy]] ve peynirle karıştır." }
+        ]},
+        { "title": "Kesme ve sarma", "steps": [
+          { "id": "s2", "text": "Bir yufkayı ({{yufka}}) tezgaha aç ve bıçakla önce ikiye, sonra her yarımı 6 üçgene kes (tıpkı pasta dilimleri gibi). Toplam 12 üçgen olur. Diğer yufka kuruyup kırılmasın diye poşetinde beklesin." },
+          { "id": "s3", "text": "Bir üçgenin geniş kenarını önüne al. Geniş kenara yakın bir yere 1 tepeleme tatlı kaşığı harcı parmak şeklinde yay." },
+          { "id": "s4", "text": "Önce yanlardaki iki kenarı içe katla, sonra geniş kenardan sivri uca doğru sıkıca sigara gibi sar." },
+          { "id": "s5", "text": "Sivri ucu parmağınla biraz suyla ({{su}}) ıslatıp yapıştır. Bütün üçgenler için tekrarla." }
+        ]},
+        { "title": "Kızartma", "steps": [
+          { "id": "s6", "text": "Tavaya {{sivi_yag}} koy ve orta ateşte [[kizartma|ısıt]]." },
+          { "id": "s7", "text": "Börekleri yapıştırılan uç alta gelecek şekilde yağa bırak (açılmasın diye). Her yüzü altın sarısı olana kadar çevirerek kızart.", "timerMinutes": 3 },
+          { "id": "s8", "text": "Kağıt havlulu tabağa al ve sıcak servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_tavuklu_pilav",
+      "name": "Tavuklu Pilav",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 4,
+      "prepMinutes": 25,
+      "cookMinutes": 50,
+      "emoji": "🍗",
+      "summary": "Tavuk suyuyla pişen pilav, üzerinde didiklenmiş tavuk. Tek tencerede doyurucu yemek.",
+      "tags": ["pilav", "tavuk", "ana yemek"],
+      "wiki": ["tr:Tavuklu pilav", "en:Chicken and rice"],
+      "video": { "searchQuery": "tavuklu pilav tarifi" },
+      "ingredients": [
+        { "id": "tavuk_gogsu", "amount": 300, "unit": "gram" },
+        { "id": "su", "amount": 6, "unit": "su bardağı", "note": "tavuğu haşlamak için" },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı", "note": "haşlama suyuna" },
+        { "id": "karabiber", "unit": "bir tutam" },
+        { "id": "pirinc", "amount": 2, "unit": "su bardağı", "note": "baldo" },
+        { "id": "tereyagi", "amount": 2, "unit": "tepeleme yemek kaşığı", "note": "yaklaşık 40 gram" },
+        { "id": "tuz", "key": "tuz_pilav", "amount": 0.5, "unit": "silme tatlı kaşığı", "note": "pilava" }
+      ],
+      "sections": [
+        { "title": "Tavuğu haşla", "steps": [
+          { "id": "s1", "text": "Tavuğu ({{tavuk_gogsu}}) tencereye koy, üzerine {{su}} ekle ve [[kaynatma|kaynat]]." },
+          { "id": "s2", "text": "Kaynayınca [[kopuk_alma|köpüğünü al]], {{tuz}} ve {{karabiber}} ekle, kısık ateşte kapağı kapalı pişir.", "timerMinutes": 30 },
+          { "id": "s3", "text": "Bu arada pirinci ({{pirinc}}) [[pirinc_yikama|yıka ve ılık tuzlu suda beklet]]." },
+          { "id": "s4", "text": "Tavuğu tabağa al (suyunu dökme, pilavda kullanacağız). Bir ölçü kabıyla 3 su bardağı tavuk suyunu ayır; az kaldıysa sıcak su ekleyerek tamamla." },
+          { "id": "s5", "text": "Tavuk elini yakmayacak kadar soğuyunca iki çatalla ya da elinle ince lifler halinde didikle." }
+        ]},
+        { "title": "Pilav", "steps": [
+          { "id": "s6", "text": "Başka bir tencerede {{tereyagi}} orta ateşte erit. Süzdüğün pirinci ekle ve 3 dakika karıştırarak [[kavurma|kavur]]." },
+          { "id": "s7", "text": "Ayırdığın 3 su bardağı sıcak tavuk suyunu ve {{tuz_pilav}} ekle, bir kez karıştır." },
+          { "id": "s8", "text": "Kaynayınca ocağı en kısığa al, kapağı kapat ve suyunu çekene kadar pişir.", "timerMinutes": 15 },
+          { "id": "s9", "text": "Ocağı kapat, didiklediğin tavuğu pilavın üzerine yay ve [[demlendirme|demlendir]].", "timerMinutes": 15 }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s10", "text": "Tavuğu pilavla hafifçe karıştırıp ayran ve turşuyla servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_tavada_kofte",
+      "name": "Tavada Köfte",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 4,
+      "prepMinutes": 25,
+      "cookMinutes": 15,
+      "emoji": "🧆",
+      "summary": "Ev usulü sulu köfte; piyaz, pilav ya da ekmek arası.",
+      "tags": ["ana yemek", "köfte", "kıyma"],
+      "wiki": ["tr:Köfte", "en:Kofta"],
+      "video": { "searchQuery": "tavada köfte tarifi" },
+      "ingredients": [
+        { "id": "kiyma", "amount": 500, "unit": "gram", "note": "orta yağlı" },
+        { "id": "sogan", "amount": 1, "unit": "adet", "note": "orta boy" },
+        { "id": "bayat_ekmek", "amount": 1, "unit": "dilim", "note": "içi" },
+        { "id": "maydanoz", "amount": 0.25, "unit": "demet" },
+        { "id": "kimyon", "amount": 1, "unit": "silme çay kaşığı" },
+        { "id": "tuz", "amount": 1, "unit": "silme tatlı kaşığı" },
+        { "id": "karabiber", "amount": 1, "unit": "silme çay kaşığı" },
+        { "id": "sivi_yag", "amount": 2, "unit": "yemek kaşığı (dolu)", "note": "tava için" }
+      ],
+      "sections": [
+        { "title": "Harç", "steps": [
+          { "id": "s1", "text": "Soğanı ({{sogan}}) [[rendeleme|rendenin ince yüzüyle rendele]] ve suyunu elinle sıkıp at." },
+          { "id": "s2", "text": "Ekmeğin ({{bayat_ekmek}}) kabuğunu ayır, içini suyla ıslatıp sıkarak suyunu çıkar. Maydanozu ({{maydanoz}}) [[ince_kiyma_dograma|ince kıy]]." },
+          { "id": "s3", "text": "Geniş bir kaba kıymayı ({{kiyma}}), soğanı, ekmeği, maydanozu, {{kimyon}}, {{tuz}} ve {{karabiber}} koy." },
+          { "id": "s4", "text": "Harç ele yapışmayıp toparlanana kadar [[yogurma|yoğur]].", "timerMinutes": 5 },
+          { "id": "s5", "text": "Kabın üzerini kapatıp buzdolabında dinlendir.", "timerMinutes": 30, "tip": "Dinlenen harç pişerken dağılmaz ve daha lezzetli olur." },
+          { "id": "s6", "text": "Ellerini ıslat. Ceviz büyüklüğünde parçalar alıp avucunda yuvarla, sonra hafifçe bastırarak yassılaştır." }
+        ]},
+        { "title": "Pişirme", "steps": [
+          { "id": "s7", "text": "Geniş tavaya {{sivi_yag}} koy ve orta-yüksek ateşte 2 dakika ısıt." },
+          { "id": "s8", "text": "Köfteleri aralıklı diz. İlk 3 dakika hiç dokunma ki alt yüzü kızarsın.", "timerMinutes": 3 },
+          { "id": "s9", "text": "Spatula ile çevir ve diğer yüzünü de pişir.", "timerMinutes": 3 },
+          { "id": "s10", "text": "Kontrol: bir köfteyi ortadan kes, içi pembe kalmamalı." }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s11", "text": "Pilav, patates kızartması veya çoban salatasıyla servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_muhallebi",
+      "name": "Muhallebi",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 6,
+      "prepMinutes": 5,
+      "cookMinutes": 20,
+      "emoji": "🍮",
+      "summary": "Pürüzsüz, hafif, tarçınlı sütlü tatlı. Fırın gerekmez.",
+      "tags": ["tatlı", "sütlü tatlı"],
+      "wiki": ["tr:Muhallebi", "en:Muhallebi"],
+      "video": { "searchQuery": "muhallebi tarifi topaksız" },
+      "ingredients": [
+        { "id": "sut", "amount": 1, "unit": "litre", "note": "5 su bardağı" },
+        { "id": "seker", "amount": 1, "unit": "su bardağı" },
+        { "id": "un", "amount": 2, "unit": "tepeleme yemek kaşığı" },
+        { "id": "nisasta", "amount": 2, "unit": "tepeleme yemek kaşığı" },
+        { "id": "tereyagi", "amount": 1, "unit": "silme tatlı kaşığı", "note": "parlaklık için", "optional": true },
+        { "id": "vanilin", "amount": 1, "unit": "paket", "optional": true },
+        { "id": "tarcin", "unit": "bir tutam", "note": "üzerine", "optional": true }
+      ],
+      "sections": [
+        { "title": "Karıştırma", "steps": [
+          { "id": "s1", "text": "Ocağı açmadan önce tencereye sütü ({{sut}}), {{seker}}, {{un}} ve {{nisasta}} koy." },
+          { "id": "s2", "text": "Tel çırpıcıyla topak kalmayana kadar çırp.", "tip": "Un ve nişasta soğuk sütte çırpılırsa hiç topaklanmaz; sıcak süte eklemek topak yapar." }
+        ]},
+        { "title": "Pişirme", "steps": [
+          { "id": "s3", "text": "Tencereyi orta ateşe koy ve tel çırpıcı ya da tahta kaşıkla durmadan karıştırarak pişir. Özellikle tencerenin dibini ve köşelerini sıyır." },
+          { "id": "s4", "text": "Karışım koyulaşıp kaynamaya başlayınca (kalın kabarcıklar çıkar) ocağı kısık ateşe al ve 2 dakika daha karıştırmaya devam et.", "timerMinutes": 15 },
+          { "id": "s5", "text": "Ocağı kapat. Kullanıyorsan {{tereyagi}} ve {{vanilin}} ekleyip 1 dakika çırp." }
+        ]},
+        { "title": "Soğutma ve servis", "steps": [
+          { "id": "s6", "text": "Sıcakken kaselere paylaştır. Üzeri kabuk bağlamasın diye her kasenin yüzeyine streç film değdirerek kapat." },
+          { "id": "s7", "text": "Oda sıcaklığına gelince buzdolabına koy ve en az 2 saat soğut.", "timerMinutes": 30 },
+          { "id": "s8", "text": "Üzerine {{tarcin}} serperek servis et." }
+        ]}
+      ]
+    },
+    {
+      "id": "tr_irmik_helvasi",
+      "name": "İrmik Helvası",
+      "cuisine": "tr",
+      "difficulty": "KOLAY",
+      "servings": 6,
+      "prepMinutes": 5,
+      "cookMinutes": 25,
+      "emoji": "🍯",
+      "summary": "Tereyağında kavrulmuş, sütlü, fıstıklı geleneksel helva.",
+      "tags": ["tatlı", "geleneksel"],
+      "wiki": ["tr:İrmik helvası", "en:Halva"],
+      "video": { "searchQuery": "irmik helvası tarifi sütlü" },
+      "ingredients": [
+        { "id": "irmik", "amount": 1, "unit": "su bardağı" },
+        { "id": "tereyagi", "amount": 125, "unit": "gram", "note": "250 gramlık paketin yarısı" },
+        { "id": "cam_fistigi", "amount": 2, "unit": "tepeleme yemek kaşığı", "optional": true },
+        { "id": "sut", "amount": 2, "unit": "su bardağı" },
+        { "id": "seker", "amount": 1, "unit": "su bardağı" },
+        { "id": "tarcin", "unit": "bir tutam", "note": "üzerine", "optional": true }
+      ],
+      "sections": [
+        { "title": "Şerbet", "steps": [
+          { "id": "s1", "text": "Küçük bir tencerede sütü ({{sut}}) ve şekeri ({{seker}}) karıştır. Şeker eriyene ve süt ısınana kadar orta ateşte ısıt, kaynatma. Sonra ocağın kenarında sıcak beklesin." }
+        ]},
+        { "title": "İrmiği kavur", "steps": [
+          { "id": "s2", "text": "Geniş bir tencerede {{tereyagi}} kısık-orta ateşte erit." },
+          { "id": "s3", "text": "Kullanıyorsan çam fıstığını ({{cam_fistigi}}) ekle ve hafif pembeleşene kadar 1 dakika karıştır." },
+          { "id": "s4", "text": "İrmiği ({{irmik}}) ekle. Tahta kaşıkla hiç durmadan karıştırarak irmik açık kahverengi olana ve fındık gibi kokana kadar [[kavurma|kavur]].", "timerMinutes": 15, "tip": "Sabır işidir: ateşi yükseltme, yoksa dıştan yanar içten çiğ kalır." }
+        ]},
+        { "title": "Şerbeti ekle", "steps": [
+          { "id": "s5", "text": "Ocağı kapat. Sıcak sütlü şerbeti yavaşça irmiğin üzerine dök (fokurdayıp buhar çıkaracak, yüzünü uzak tut).", "tip": "DİKKAT: Buhar yakabilir; uzun saplı kaşık kullan." },
+          { "id": "s6", "text": "Hızlıca karıştır, sonra ocağı kısık ateşe aç ve helva suyunu çekip tencerenin kenarından ayrılana kadar karıştır.", "timerMinutes": 3 },
+          { "id": "s7", "text": "Ocağı kapat, kapağın altına kağıt havlu koyup kapat ve [[demlendirme|demlendir]].", "timerMinutes": 15 }
+        ]},
+        { "title": "Servis", "steps": [
+          { "id": "s8", "text": "Kaşıkla karıştırıp tabaklara al. İstersen bir çay bardağına bastırıp tabağa ters çevirerek şekil ver. Üzerine {{tarcin}} serp." }
+        ]}
+      ]
+    }
+  ]
+}

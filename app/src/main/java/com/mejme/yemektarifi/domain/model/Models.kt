@@ -61,12 +61,18 @@ data class RecipeIngredient(
     val unit: String = "",
     val note: String? = null,
     val optional: Boolean = false,
-    val group: String? = null                   // Örn. "Hamur için", "Sos için"
-)
+    val group: String? = null,                  // Örn. "Hamur için", "Sos için"
+    val key: String? = null                     // Aynı malzeme tarifte iki kez geçiyorsa ayırt etmek için (örn. "tereyagi_sos")
+) {
+    /** Adım metinlerinde {{...}} ile bu malzemeye verilen ad: key yoksa malzeme id'si */
+    val ref: String get() = key ?: id
+}
 
 /**
  * Tek bir yapılış adımı.
  * Metin içinde [[teknik_id|görünen yazı]] şeklinde teknik bağlantısı olabilir.
+ * {{malzeme}} yazılan yere o malzemenin miktarı yazılır (örn. {{sivi_yag}} -> "2 yemek kaşığı (dolu) sıvı yağ").
+ * Miktar, seçilen kişi sayısına göre otomatik büyür/küçülür.
  */
 @Serializable
 data class RecipeStep(

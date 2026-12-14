@@ -81,6 +81,15 @@ class DataStoreUserDataRepository(context: Context) : UserDataRepository {
         }
     }
 
+    // ---------- Benim notum ----------
+    private fun noteKey(recipeId: String) = stringPreferencesKey("not_$recipeId")
+
+    override fun note(recipeId: String): Flow<String> = store.data.map { it[noteKey(recipeId)] ?: "" }
+
+    override suspend fun setNote(recipeId: String, text: String) {
+        store.edit { it[noteKey(recipeId)] = text }
+    }
+
     // ---------- Kendi fotoğrafın ----------
     override fun customPhoto(recipeId: String): Flow<String?> = store.data.map { it[photoKey(recipeId)] }
 

@@ -13,27 +13,38 @@ import kotlin.math.floor
 sealed interface StepSegment {
     data class Plain(val text: String) : StepSegment
     data class TechniqueRef(val techniqueId: String, val label: String) : StepSegment
+    data class IngredientRef(val key: String) : StepSegment
 }
 
 object StepMarkup {
-    // [[kup_dograma|küçük küpler halinde doğra]] biçimini yakalar
-    private val regex = Regex("""\[\[([a-z0-9_]+)\|([^\]]+)]]""")
+    // [[kup_dograma|küçük küpler halinde doğra]] (teknik) veya {{sivi_yag}} (malzeme miktarı) biçimlerini yakalar
+    private val regex = Regex("""\[\[([a-z0-9_]+)\|([^\]]+)]]|\{\{([a-z0-9_]+)}}""")
 
-    /** Metni düz yazı ve teknik bağlantısı parçalarına ayırır */
+    /** Metni düz yazı, teknik bağlantısı ve malzeme miktarı parçalarına ayırır */
     fun parse(text: String): List<StepSegment> {
         val result = mutableListOf<StepSegment>()
         var last = 0
         for (m in regex.findAll(text)) {
             if (m.range.first > last) result += StepSegment.Plain(text.substring(last, m.range.first))
-            result += StepSegment.TechniqueRef(m.groupValues[1], m.groupValues[2])
+            result += if (m.groupValues[3].isNotEmpty()) {
+                StepSegment.IngredientRef(m.groupValues[3])
+            } else {
+                StepSegment.TechniqueRef(m.groupValues[1], m.groupValues[2])
+            }
             last = m.range.last + 1
         }
         if (last < text.length) result += StepSegment.Plain(text.substring(last))
         return result
     }
 
-    /** İşaretleri temizleyip sadece okunacak yazıyı döndürür (paylaşım ve yapay zeka için) */
-    fun plain(text: String): String = regex.replace(text) { it.groupValues[2] }
+    /**
+     * İşaretleri temizleyip okunacak düz yazıyı döndürür (paylaşım ve yapay zeka için).
+     * ingredientText: {{malzeme}} yerine yazılacak metni verir (örn. "2 yemek kaşığı sıvı yağ").
+     */
+    fun plain(text: String, ingredientText: (String) -> String = { it }): String =
+        regex.replace(text) { m ->
+            if (m.groupValues[3].isNotEmpty()) ingredientText(m.groupValues[3]) else m.groupValues[2]
+        }
 }
 
 object TextNormalizer {
@@ -72,6 +83,22 @@ object AmountFormatter {
             else -> "$whole$fracStr"
         }
         return "$num $unit".trim()
+    }
+
+    /** Adım içinde kullanılan kısa hali: "2 yemek kaşığı (dolu) sıvı yağ" (not ve isteğe bağlı yazısı olmadan) */
+    fun shortLine(item: RecipeIngredient, defs: Map<String, IngredientDef>, scale: Double): String {
+        val name = defs[item.id]?.name?.lowercase(Locale("tr", "TR")) ?: item.id
+        val amount = format(item.amount, item.unit, scale)
+        return if (amount.isBlank()) name else "$amount $name"
+    }
+
+    /** Tarifteki {{anahtar}} için metni bulur (bulamazsa anahtarı olduğu gibi döndürür) */
+    fun resolver(
+        ingredients: List<RecipeIngredient>,
+        defs: Map<String, IngredientDef>,
+        scale: Double
+    ): (String) -> String = { key ->
+        ingredients.firstOrNull { it.ref == key }?.let { shortLine(it, defs, scale) } ?: key
     }
 
     /** Bir malzeme satırını tam cümle olarak yazar: "1 su bardağı kırmızı mercimek (yıkanmış)" */

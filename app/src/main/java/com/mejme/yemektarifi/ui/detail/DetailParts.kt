@@ -23,6 +23,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -30,11 +31,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
@@ -44,6 +47,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withLink
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.mejme.yemektarifi.domain.model.RecipeStep
@@ -70,14 +74,17 @@ fun StepRow(
     done: Boolean,
     onToggle: (Boolean) -> Unit,
     onTechnique: (String) -> Unit,
-    onTimer: (Int) -> Unit
+    onTimer: (Int) -> Unit,
+    ingredientText: (String) -> String
 ) {
     val linkStyle = SpanStyle(
         color = MaterialTheme.colorScheme.secondary,
         fontWeight = FontWeight.SemiBold,
         textDecoration = TextDecoration.Underline
     )
-    // Metni parçalara ayırıp teknik bağlantılarını renklendir
+    // Malzeme miktarları kalın ve ana renkte yazılır (örn. "2 yemek kaşığı (dolu) sıvı yağ")
+    val amountStyle = SpanStyle(color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+    // Metni parçalara ayırıp teknik bağlantılarını ve miktarları renklendir
     val annotated = buildAnnotatedString {
         StepMarkup.parse(step.text).forEach { seg ->
             when (seg) {
@@ -88,6 +95,7 @@ fun StepRow(
                         styles = TextLinkStyles(style = linkStyle)
                     ) { onTechnique(seg.techniqueId) }
                 ) { append(seg.label) }
+                is StepSegment.IngredientRef -> withStyle(amountStyle) { append(ingredientText(seg.key)) }
             }
         }
     }
@@ -222,4 +230,69 @@ fun TimerDialog(minutes: Int, onDismiss: () -> Unit) {
             }
         }
     )
+}
+
+/**
+ * "Benim notum:" kutusu. Kapalıyken tek satır yer kaplar; dokununca açılır ve yazılabilir.
+ * Yazılanlar yazmayı bıraktıktan yarım saniye sonra otomatik kaydedilir.
+ */
+@Composable
+fun MyNoteCard(initial: String, onSave: (String) -> Unit) {
+    var expanded by rememberSaveable { mutableStateOf(false) }
+    var text by rememberSaveable { mutableStateOf(initial) }
+    var savedText by remember { mutableStateOf(initial) }
+
+    // Otomatik kayıt: yazı değiştikten 500 ms sonra
+    LaunchedEffect(text) {
+        if (text != savedText) {
+            delay(500)
+            onSave(text)
+            savedText = text
+        }
+    }
+
+    Card(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp),
+        shape = RoundedCornerShape(14.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)
+    ) {
+        // Başlık satırı: dokununca açılır/kapanır
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .clickable { expanded = !expanded }
+                .padding(horizontal = 14.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text("📝 Benim notum:", fontWeight = FontWeight.Bold, style = MaterialTheme.typography.bodyMedium)
+            Text(
+                if (expanded) "" else text.ifBlank { "dokun ve not ekle" }.replace("\n", " "),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onTertiaryContainer.copy(alpha = if (text.isBlank()) 0.6f else 1f),
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f).padding(start = 6.dp)
+            )
+            Text(if (expanded) "▲" else "▼", style = MaterialTheme.typography.bodyMedium)
+        }
+        if (expanded) {
+            Column(Modifier.padding(start = 12.dp, end = 12.dp, bottom = 10.dp)) {
+                OutlinedTextField(
+                    value = text,
+                    onValueChange = { text = it },
+                    modifier = Modifier.fillMaxWidth(),
+                    placeholder = { Text("Örn: Tuzu biraz az koydum, daha iyi oldu.") },
+                    minLines = 3
+                )
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        if (text == savedText) "Kaydedildi ✓" else "Kaydediliyor…",
+                        style = MaterialTheme.typography.labelMedium,
+                        modifier = Modifier.weight(1f)
+                    )
+                    TextButton(onClick = { onSave(text); savedText = text; expanded = false }) { Text("Kapat") }
+                }
+            }
+        }
+    }
 }

@@ -165,11 +165,18 @@ fun DetailScreen(
             return@Scaffold
         }
         val scale = s.servings.toDouble() / recipe.servings
+        // Adımlardaki {{malzeme}} yerine yazılacak miktar (kişi sayısına göre ölçeklenir)
+        val amountOf = AmountFormatter.resolver(recipe.ingredients, s.ingredients, scale)
 
         LazyColumn(
             modifier = Modifier.fillMaxSize().padding(padding),
             contentPadding = PaddingValues(bottom = 110.dp)
         ) {
+            // ---------- Benim notum (en üstte, kapalıyken tek satır) ----------
+            item(key = "benim_notum") {
+                s.note?.let { MyNoteCard(initial = it, onSave = { t -> vm.saveNote(t) }) }
+            }
+
             // ---------- Büyük görsel + fotoğraf değiştirme ----------
             item {
                 Box {
@@ -254,8 +261,14 @@ fun DetailScreen(
             if (tab == 0) {
                 // ---------- MALZEMELER ----------
                 item {
+                    if (s.techniques.containsKey("olcu_rehberi")) {
+                        TextButton(
+                            onClick = { openTechnique = "olcu_rehberi" },
+                            modifier = Modifier.padding(start = 8.dp, top = 4.dp)
+                        ) { Text("📏 Ölçüler nasıl anlaşılır? (silme, tepeleme, su bardağı…)") }
+                    }
                     Row(
-                        Modifier.fillMaxWidth().padding(16.dp),
+                        Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Text("Kaç kişilik?", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
@@ -319,10 +332,13 @@ fun DetailScreen(
                             if (s.doneSteps > 0) TextButton(onClick = { vm.resetSteps() }) { Text("Sıfırla") }
                         }
                         Text(
-                            "💡 Renkli yazılara dokunursan o tekniğin nasıl yapıldığını görürsün.",
+                            "💡 Yeşil yazılara dokunursan o tekniğin nasıl yapıldığını görürsün. Kalın kırmızı yazılar o adımda kullanacağın miktardır.",
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.secondary
                         )
+                        if (s.techniques.containsKey("olcu_rehberi")) {
+                            TextButton(onClick = { openTechnique = "olcu_rehberi" }) { Text("📏 Ölçü rehberi") }
+                        }
                     }
                 }
                 var number = 1
@@ -346,7 +362,8 @@ fun DetailScreen(
                                     done = step.id in s.checked,
                                     onToggle = { vm.toggleStep(step.id, it) },
                                     onTechnique = { openTechnique = it },
-                                    onTimer = { timerMinutes = it }
+                                    onTimer = { timerMinutes = it },
+                                    ingredientText = amountOf
                                 )
                             }
                         }

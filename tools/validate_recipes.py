@@ -15,8 +15,10 @@ from pathlib import Path
 KOK = Path(__file__).resolve().parent.parent / "app" / "src" / "main" / "assets" / "recipes"
 ZORLUKLAR = {"COK_KOLAY", "KOLAY", "ORTA", "ZOR"}
 TEKNIK_ISARETI = re.compile(r"\[\[([a-z0-9_]+)\|([^\]]+)\]\]")
+MALZEME_ISARETI = re.compile(r"\{\{([a-z0-9_]+)\}\}")
 
 hatalar = []
+uyarilar = []
 
 
 def oku(yol):
@@ -56,10 +58,16 @@ for paket in sorted((KOK / "packs").glob("*.json")):
             sayac[t["difficulty"]] += 1
         if "searchQuery" not in t.get("video", {}):
             hatalar.append(f"{ad}: video.searchQuery eksik")
-        # Malzemeler havuzda tanımlı mı?
+        # Malzemeler havuzda tanımlı mı? Adımlardaki {{anahtar}} için anahtarlar tekil mi?
+        anahtarlar = set()
         for m in t.get("ingredients", []):
             if m.get("id") not in malzemeler:
                 hatalar.append(f"{ad}: malzeme '{m.get('id')}' ingredients.json içinde yok")
+            anahtar = m.get("key") or m.get("id")
+            if anahtar in anahtarlar:
+                hatalar.append(f"{ad}: malzeme anahtarı '{anahtar}' iki kez var; ikincisine farklı bir \"key\" ver")
+            anahtarlar.add(anahtar)
+        kullanilan = set()
         # Adımlar
         adim_idleri = set()
         if not t.get("sections"):
@@ -74,10 +82,21 @@ for paket in sorted((KOK / "packs").glob("*.json")):
                 for tek_id, _ in TEKNIK_ISARETI.findall(a.get("text", "")):
                     if tek_id not in teknikler:
                         hatalar.append(f"{ad}/{a.get('id')}: teknik '{tek_id}' techniques.json içinde yok")
+                for k in MALZEME_ISARETI.findall(a.get("text", "")):
+                    kullanilan.add(k)
+                    if k not in anahtarlar:
+                        hatalar.append(f"{ad}/{a.get('id')}: {{{{{k}}}}} malzeme listesinde yok")
                 # Yarım kalmış işaret: [[ var ama kapanmamış
                 if a.get("text", "").count("[[") != len(TEKNIK_ISARETI.findall(a.get("text", ""))):
                     hatalar.append(f"{ad}/{a.get('id')}: bozuk [[teknik|yazı]] işareti")
 
+        # Uyarı: listede olup hiçbir adımda miktarı geçmeyen malzemeler (hata değil)
+        eksik = [a for a in anahtarlar if a not in kullanilan]
+        if eksik:
+            uyarilar.append(f"{ad}: adımlarda miktarı yazılmayan malzemeler -> {', '.join(sorted(eksik))}")
+
+for u in uyarilar:
+    print("⚠️ ", u)
 print(f"Toplam tarif: {len(tum_tarif_idleri)}  |  " + "  ".join(f"{z}: {s}" for z, s in sayac.items()))
 if hatalar:
     print("\n❌ HATALAR:")

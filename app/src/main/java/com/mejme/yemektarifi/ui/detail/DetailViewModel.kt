@@ -31,7 +31,8 @@ data class DetailUiState(
     val checked: Set<String> = emptySet(),
     val favorite: Boolean = false,
     val servings: Int = 1,
-    val customPhoto: String? = null
+    val customPhoto: String? = null,
+    val note: String? = null          // null = henüz yüklenmedi
 ) {
     val totalSteps: Int get() = recipe?.allSteps?.size ?: 0
     val doneSteps: Int get() = recipe?.allSteps?.count { it.id in checked } ?: 0
@@ -53,13 +54,14 @@ class DetailViewModel(
         userData.checkedSteps(recipeId),
         userData.favorites,
         servingsOverride,
-        userData.customPhoto(recipeId)
-    ) { b, checked, favs, srv, photo ->
+        combine(userData.customPhoto(recipeId), userData.note(recipeId)) { p, n -> p to n }
+    ) { b, checked, favs, srv, (photo, note) ->
         b.copy(
             checked = checked,
             favorite = recipeId in favs,
             servings = srv ?: (b.recipe?.servings ?: 1),
-            customPhoto = photo
+            customPhoto = photo,
+            note = note
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), DetailUiState())
 
@@ -79,6 +81,9 @@ class DetailViewModel(
     fun toggleStep(stepId: String, checked: Boolean) = viewModelScope.launch {
         userData.setStepChecked(recipeId, stepId, checked)
     }
+
+    /** "Benim notum" kutusundaki yazıyı kaydeder */
+    fun saveNote(text: String) = viewModelScope.launch { userData.setNote(recipeId, text) }
 
     fun resetSteps() = viewModelScope.launch { userData.resetSteps(recipeId) }
 

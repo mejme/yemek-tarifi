@@ -1,65 +1,458 @@
 {
   "ingredients": [
-    { "id": "sogan", "name": "Kuru soğan", "aliases": ["soğan"], "category": "Sebze" },
-    { "id": "yesil_sogan", "name": "Taze soğan", "aliases": ["yeşil soğan"], "category": "Sebze" },
-    { "id": "sarimsak", "name": "Sarımsak", "category": "Sebze" },
-    { "id": "havuc", "name": "Havuç", "category": "Sebze" },
-    { "id": "patates", "name": "Patates", "category": "Sebze" },
-    { "id": "domates", "name": "Domates", "category": "Sebze" },
-    { "id": "sivri_biber", "name": "Yeşil sivri biber", "aliases": ["biber", "sivri biber", "çarliston"], "category": "Sebze" },
-    { "id": "kapya_biber", "name": "Kırmızı kapya biber", "aliases": ["biber", "kapya"], "category": "Sebze" },
-    { "id": "salatalik", "name": "Salatalık", "aliases": ["hıyar"], "category": "Sebze" },
-    { "id": "patlican", "name": "Patlıcan", "category": "Sebze" },
-    { "id": "taze_fasulye", "name": "Taze fasulye", "aliases": ["çalı fasulye", "yeşil fasulye"], "category": "Sebze" },
-    { "id": "kabak", "name": "Kabak", "aliases": ["sakız kabağı"], "category": "Sebze" },
-    { "id": "ispanak", "name": "Ispanak", "category": "Sebze" },
-    { "id": "mantar", "name": "Mantar", "category": "Sebze" },
-    { "id": "marul", "name": "Marul", "aliases": ["kıvırcık", "yeşillik"], "category": "Sebze" },
-    { "id": "maydanoz", "name": "Maydanoz", "aliases": ["yeşillik"], "category": "Yeşillik" },
-    { "id": "dereotu", "name": "Dereotu", "category": "Yeşillik" },
-    { "id": "nane_taze", "name": "Taze nane", "aliases": ["nane"], "category": "Yeşillik" },
-    { "id": "limon", "name": "Limon", "category": "Meyve" },
-
-    { "id": "kirmizi_mercimek", "name": "Kırmızı mercimek", "aliases": ["mercimek"], "category": "Bakliyat ve tahıl" },
-    { "id": "pirinc", "name": "Pirinç", "aliases": ["baldo", "osmancık"], "category": "Bakliyat ve tahıl" },
-    { "id": "sehriye", "name": "Arpa şehriye", "aliases": ["şehriye"], "category": "Bakliyat ve tahıl" },
-    { "id": "pilavlik_bulgur", "name": "Pilavlık bulgur", "aliases": ["bulgur", "iri bulgur"], "category": "Bakliyat ve tahıl" },
-    { "id": "ince_bulgur", "name": "İnce (köftelik) bulgur", "aliases": ["bulgur", "köftelik bulgur"], "category": "Bakliyat ve tahıl" },
-    { "id": "kuru_fasulye", "name": "Kuru fasulye", "aliases": ["fasulye"], "category": "Bakliyat ve tahıl" },
-    { "id": "nohut", "name": "Nohut", "category": "Bakliyat ve tahıl" },
-    { "id": "un", "name": "Un", "aliases": ["buğday unu"], "category": "Bakliyat ve tahıl" },
-    { "id": "pirinc_unu", "name": "Pirinç unu", "category": "Bakliyat ve tahıl" },
-    { "id": "makarna", "name": "Makarna", "category": "Bakliyat ve tahıl" },
-    { "id": "bayat_ekmek", "name": "Bayat ekmek", "aliases": ["ekmek"], "category": "Bakliyat ve tahıl" },
-
-    { "id": "kiyma", "name": "Dana kıyma", "aliases": ["kıyma", "et"], "category": "Et, tavuk ve şarküteri" },
-    { "id": "dana_kusbasi", "name": "Dana kuşbaşı", "aliases": ["kuşbaşı", "et"], "category": "Et, tavuk ve şarküteri" },
-    { "id": "tavuk_gogsu", "name": "Tavuk göğsü", "aliases": ["tavuk"], "category": "Et, tavuk ve şarküteri" },
-    { "id": "tavuk_baget", "name": "Tavuk baget", "aliases": ["tavuk", "but"], "category": "Et, tavuk ve şarküteri" },
-    { "id": "sucuk", "name": "Sucuk", "category": "Et, tavuk ve şarküteri" },
-
-    { "id": "yumurta", "name": "Yumurta", "category": "Süt ürünleri ve yumurta" },
-    { "id": "yogurt", "name": "Yoğurt", "category": "Süt ürünleri ve yumurta" },
-    { "id": "sut", "name": "Süt", "category": "Süt ürünleri ve yumurta" },
-    { "id": "tereyagi", "name": "Tereyağı", "aliases": ["yağ"], "category": "Süt ürünleri ve yumurta" },
-    { "id": "beyaz_peynir", "name": "Beyaz peynir", "aliases": ["peynir"], "category": "Süt ürünleri ve yumurta" },
-
-    { "id": "sivi_yag", "name": "Sıvı yağ", "aliases": ["ayçiçek yağı", "yağ"], "category": "Yağ ve sos", "basic": true },
-    { "id": "zeytinyagi", "name": "Zeytinyağı", "aliases": ["yağ"], "category": "Yağ ve sos" },
-    { "id": "salca_domates", "name": "Domates salçası", "aliases": ["salça"], "category": "Yağ ve sos" },
-    { "id": "salca_biber", "name": "Biber salçası", "aliases": ["salça"], "category": "Yağ ve sos" },
-    { "id": "nar_eksisi", "name": "Nar ekşisi", "category": "Yağ ve sos" },
-
-    { "id": "tuz", "name": "Tuz", "category": "Baharat", "basic": true },
-    { "id": "karabiber", "name": "Karabiber", "category": "Baharat", "basic": true },
-    { "id": "pul_biber", "name": "Pul biber", "aliases": ["kırmızı biber"], "category": "Baharat" },
-    { "id": "kimyon", "name": "Kimyon", "category": "Baharat" },
-    { "id": "nane_kuru", "name": "Kuru nane", "aliases": ["nane"], "category": "Baharat" },
-    { "id": "kekik", "name": "Kekik", "category": "Baharat" },
-    { "id": "tarcin", "name": "Tarçın", "category": "Baharat" },
-    { "id": "sumak", "name": "Sumak", "category": "Baharat" },
-
-    { "id": "su", "name": "Su", "category": "Diğer", "basic": true },
-    { "id": "seker", "name": "Toz şeker", "aliases": ["şeker"], "category": "Diğer" }
+    {
+      "id": "sogan",
+      "name": "Kuru soğan",
+      "aliases": [
+        "soğan"
+      ],
+      "category": "Sebze"
+    },
+    {
+      "id": "yesil_sogan",
+      "name": "Taze soğan",
+      "aliases": [
+        "yeşil soğan"
+      ],
+      "category": "Sebze"
+    },
+    {
+      "id": "sarimsak",
+      "name": "Sarımsak",
+      "category": "Sebze"
+    },
+    {
+      "id": "havuc",
+      "name": "Havuç",
+      "category": "Sebze"
+    },
+    {
+      "id": "patates",
+      "name": "Patates",
+      "category": "Sebze"
+    },
+    {
+      "id": "domates",
+      "name": "Domates",
+      "category": "Sebze"
+    },
+    {
+      "id": "sivri_biber",
+      "name": "Yeşil sivri biber",
+      "aliases": [
+        "biber",
+        "sivri biber",
+        "çarliston"
+      ],
+      "category": "Sebze"
+    },
+    {
+      "id": "kapya_biber",
+      "name": "Kırmızı kapya biber",
+      "aliases": [
+        "biber",
+        "kapya"
+      ],
+      "category": "Sebze"
+    },
+    {
+      "id": "salatalik",
+      "name": "Salatalık",
+      "aliases": [
+        "hıyar"
+      ],
+      "category": "Sebze"
+    },
+    {
+      "id": "patlican",
+      "name": "Patlıcan",
+      "category": "Sebze"
+    },
+    {
+      "id": "taze_fasulye",
+      "name": "Taze fasulye",
+      "aliases": [
+        "çalı fasulye",
+        "yeşil fasulye"
+      ],
+      "category": "Sebze"
+    },
+    {
+      "id": "kabak",
+      "name": "Kabak",
+      "aliases": [
+        "sakız kabağı"
+      ],
+      "category": "Sebze"
+    },
+    {
+      "id": "ispanak",
+      "name": "Ispanak",
+      "category": "Sebze"
+    },
+    {
+      "id": "mantar",
+      "name": "Mantar",
+      "category": "Sebze"
+    },
+    {
+      "id": "marul",
+      "name": "Marul",
+      "aliases": [
+        "kıvırcık",
+        "yeşillik"
+      ],
+      "category": "Sebze"
+    },
+    {
+      "id": "maydanoz",
+      "name": "Maydanoz",
+      "aliases": [
+        "yeşillik"
+      ],
+      "category": "Yeşillik"
+    },
+    {
+      "id": "dereotu",
+      "name": "Dereotu",
+      "category": "Yeşillik"
+    },
+    {
+      "id": "nane_taze",
+      "name": "Taze nane",
+      "aliases": [
+        "nane"
+      ],
+      "category": "Yeşillik"
+    },
+    {
+      "id": "limon",
+      "name": "Limon",
+      "category": "Meyve"
+    },
+    {
+      "id": "kirmizi_mercimek",
+      "name": "Kırmızı mercimek",
+      "aliases": [
+        "mercimek"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "pirinc",
+      "name": "Pirinç",
+      "aliases": [
+        "baldo",
+        "osmancık"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "sehriye",
+      "name": "Arpa şehriye",
+      "aliases": [
+        "şehriye"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "pilavlik_bulgur",
+      "name": "Pilavlık bulgur",
+      "aliases": [
+        "bulgur",
+        "iri bulgur"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "ince_bulgur",
+      "name": "İnce (köftelik) bulgur",
+      "aliases": [
+        "bulgur",
+        "köftelik bulgur"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "kuru_fasulye",
+      "name": "Kuru fasulye",
+      "aliases": [
+        "fasulye"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "nohut",
+      "name": "Nohut",
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "un",
+      "name": "Un",
+      "aliases": [
+        "buğday unu"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "pirinc_unu",
+      "name": "Pirinç unu",
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "makarna",
+      "name": "Makarna",
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "bayat_ekmek",
+      "name": "Bayat ekmek",
+      "aliases": [
+        "ekmek"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "kiyma",
+      "name": "Dana kıyma",
+      "aliases": [
+        "kıyma",
+        "et"
+      ],
+      "category": "Et, tavuk ve şarküteri"
+    },
+    {
+      "id": "dana_kusbasi",
+      "name": "Dana kuşbaşı",
+      "aliases": [
+        "kuşbaşı",
+        "et"
+      ],
+      "category": "Et, tavuk ve şarküteri"
+    },
+    {
+      "id": "tavuk_gogsu",
+      "name": "Tavuk göğsü",
+      "aliases": [
+        "tavuk"
+      ],
+      "category": "Et, tavuk ve şarküteri"
+    },
+    {
+      "id": "tavuk_baget",
+      "name": "Tavuk baget",
+      "aliases": [
+        "tavuk",
+        "but"
+      ],
+      "category": "Et, tavuk ve şarküteri"
+    },
+    {
+      "id": "sucuk",
+      "name": "Sucuk",
+      "category": "Et, tavuk ve şarküteri"
+    },
+    {
+      "id": "yumurta",
+      "name": "Yumurta",
+      "category": "Süt ürünleri ve yumurta"
+    },
+    {
+      "id": "yogurt",
+      "name": "Yoğurt",
+      "category": "Süt ürünleri ve yumurta"
+    },
+    {
+      "id": "sut",
+      "name": "Süt",
+      "category": "Süt ürünleri ve yumurta"
+    },
+    {
+      "id": "tereyagi",
+      "name": "Tereyağı",
+      "aliases": [
+        "yağ"
+      ],
+      "category": "Süt ürünleri ve yumurta"
+    },
+    {
+      "id": "beyaz_peynir",
+      "name": "Beyaz peynir",
+      "aliases": [
+        "peynir"
+      ],
+      "category": "Süt ürünleri ve yumurta"
+    },
+    {
+      "id": "sivi_yag",
+      "name": "Sıvı yağ",
+      "aliases": [
+        "ayçiçek yağı",
+        "yağ"
+      ],
+      "category": "Yağ ve sos",
+      "basic": true
+    },
+    {
+      "id": "zeytinyagi",
+      "name": "Zeytinyağı",
+      "aliases": [
+        "yağ"
+      ],
+      "category": "Yağ ve sos"
+    },
+    {
+      "id": "salca_domates",
+      "name": "Domates salçası",
+      "aliases": [
+        "salça"
+      ],
+      "category": "Yağ ve sos"
+    },
+    {
+      "id": "salca_biber",
+      "name": "Biber salçası",
+      "aliases": [
+        "salça"
+      ],
+      "category": "Yağ ve sos"
+    },
+    {
+      "id": "nar_eksisi",
+      "name": "Nar ekşisi",
+      "category": "Yağ ve sos"
+    },
+    {
+      "id": "tuz",
+      "name": "Tuz",
+      "category": "Baharat",
+      "basic": true
+    },
+    {
+      "id": "karabiber",
+      "name": "Karabiber",
+      "category": "Baharat",
+      "basic": true
+    },
+    {
+      "id": "pul_biber",
+      "name": "Pul biber",
+      "aliases": [
+        "kırmızı biber"
+      ],
+      "category": "Baharat"
+    },
+    {
+      "id": "kimyon",
+      "name": "Kimyon",
+      "category": "Baharat"
+    },
+    {
+      "id": "nane_kuru",
+      "name": "Kuru nane",
+      "aliases": [
+        "nane"
+      ],
+      "category": "Baharat"
+    },
+    {
+      "id": "kekik",
+      "name": "Kekik",
+      "category": "Baharat"
+    },
+    {
+      "id": "tarcin",
+      "name": "Tarçın",
+      "category": "Baharat"
+    },
+    {
+      "id": "sumak",
+      "name": "Sumak",
+      "category": "Baharat"
+    },
+    {
+      "id": "su",
+      "name": "Su",
+      "category": "Diğer",
+      "basic": true
+    },
+    {
+      "id": "seker",
+      "name": "Toz şeker",
+      "aliases": [
+        "şeker"
+      ],
+      "category": "Diğer"
+    },
+    {
+      "id": "yufka",
+      "name": "Yufka",
+      "aliases": [
+        "börek yufkası"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "irmik",
+      "name": "İrmik",
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "nisasta",
+      "name": "Buğday nişastası",
+      "aliases": [
+        "nişasta"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "ekmek",
+      "name": "Ekmek",
+      "aliases": [
+        "tost ekmeği"
+      ],
+      "category": "Bakliyat ve tahıl"
+    },
+    {
+      "id": "kasar",
+      "name": "Kaşar peyniri",
+      "aliases": [
+        "kaşar",
+        "peynir"
+      ],
+      "category": "Süt ürünleri ve yumurta"
+    },
+    {
+      "id": "ceviz",
+      "name": "Ceviz içi",
+      "aliases": [
+        "ceviz"
+      ],
+      "category": "Diğer"
+    },
+    {
+      "id": "cam_fistigi",
+      "name": "Çam fıstığı",
+      "aliases": [
+        "fıstık"
+      ],
+      "category": "Diğer"
+    },
+    {
+      "id": "sirke",
+      "name": "Sirke",
+      "aliases": [
+        "üzüm sirkesi"
+      ],
+      "category": "Yağ ve sos"
+    },
+    {
+      "id": "vanilin",
+      "name": "Vanilin",
+      "aliases": [
+        "vanilya"
+      ],
+      "category": "Diğer"
+    }
   ]
 }
